@@ -22,7 +22,6 @@ Update your local repository:
 ```powershell
 git checkout main
 git pull --ff-only
-git submodule update --init --recursive
 ```
 
 Create a task branch:
@@ -49,7 +48,7 @@ Open a Pull Request and ask another teammate to review.
 - For task/pose changes, `run_eight_object_pick_place.py --prepare-only` passes.
 - Simulation/replay commands are included in the PR description when behavior changes.
 - Large artifacts are shared outside normal Git or through Git LFS.
-- `third_party/PINN_OpenArm_waihuan` stays as a submodule; do not copy its generated results into the main repository.
+- `third_party/PINN_OpenArm_waihuan` is vendored into this repository; do not commit its generated `result/` outputs.
 
 ## Large Files
 

@@ -1,0 +1,14 @@
+name: pinn_openarm
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - pillow
+  - pip
+  - pip:
+      - tensorflow-cpu==2.15.1
+      - mujoco==3.6.0
+      - mujoco-python-viewer==0.1.4

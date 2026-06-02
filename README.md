@@ -11,22 +11,16 @@ MuJoCo/OpenArm pick-and-place experiments with PINN/MPPI control, multi-object t
 - `scenes/`: MuJoCo scene bundles and reusable XML assets.
 - `generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm/`: current canonical 8-object task JSON and pose assets.
 - `best_tcp_poses_contact_center/`: grasp TCP pose assets used by current tasks.
-- `third_party/PINN_OpenArm_waihuan/`: external PINN/OpenArm dependency, tracked as a Git submodule.
+- `third_party/PINN_OpenArm_waihuan/`: vendored PINN/OpenArm dependency used by the local environment and predictor.
 - `trajectory_recordings/`: local simulation outputs, intentionally ignored by Git.
 
 ## Environment
 
-Clone with submodules so the PINN/OpenArm dependency is available:
+Clone the repository:
 
 ```powershell
-git clone --recurse-submodules https://github.com/zack90565-afk/zhuaqv.git
+git clone https://github.com/zack90565-afk/zhuaqv.git
 cd zhuaqv
-```
-
-If you already cloned without submodules:
-
-```powershell
-git submodule update --init --recursive
 ```
 
 Use the existing Conda environment:

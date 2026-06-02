@@ -30,6 +30,11 @@ screenshot.png
 datasets/
 zhuaqv-2/
 
+# Local outputs inside the vendored PINN/OpenArm dependency
+third_party/PINN_OpenArm_waihuan/.vscode/
+third_party/PINN_OpenArm_waihuan/result/
+third_party/PINN_OpenArm_waihuan/.git_local_backup/
+
 # Simulation outputs and generated media
 trajectory_recordings/
 exports/
