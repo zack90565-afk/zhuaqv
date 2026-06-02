@@ -1,0 +1,653 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="openarm left arm table scene">
+  <include file="openarm_bimanual_rotated.xml" />
+  <statistic center="-0.20 0.28 0.52" extent="1.0" meansize="0.05" />
+  <option timestep="0.002" gravity="0 0 -9.81">
+    <flag warmstart="enable" />
+  </option>
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0" />
+    <rgba haze="0.15 0.25 0.35 1" />
+    <global azimuth="155" elevation="-18" />
+    <quality shadowsize="8192" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.30 0.45 0.62" rgb2="0 0 0" width="512" height="3072" />
+    <texture type="2d" name="groundplane_left_table" builtin="checker" mark="edge" rgb1="0.20 0.24 0.27" rgb2="0.12 0.15 0.17" markrgb="0.75 0.75 0.75" width="300" height="300" />
+    <material name="groundplane_left_table" texture="groundplane_left_table" texuniform="true" texrepeat="6 6" reflectance="0.12" />
+    <material name="left_table_top" rgba="0.46 0.43 0.38 1" specular="0.25" shininess="0.35" />
+    <material name="left_table_edge" rgba="0.20 0.20 0.21 1" specular="0.15" shininess="0.25" />
+    <material name="zone_red" rgba="0.95 0.18 0.15 0.45" specular="0.1" shininess="0.15" />
+    <material name="zone_yellow" rgba="0.95 0.78 0.12 0.45" specular="0.1" shininess="0.15" />
+    <material name="zone_blue" rgba="0.10 0.38 0.95 0.45" specular="0.1" shininess="0.15" />
+    <material name="zone_border" rgba="0.03 0.03 0.035 1" specular="0.05" shininess="0.1" />
+    <texture type="2d" name="cole_hardware_mug_texture" file="../Cole_Hardware_Mug_Classic_Blue/texture.png" />
+    <material name="cole_hardware_mug_material_0" texture="cole_hardware_mug_texture" specular="0.5" shininess="0.5" />
+    <mesh name="cole_hardware_mug_model" file="../../Cole_Hardware_Mug_Classic_Blue/model.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_0" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_0.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_1" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_1.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_2" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_2.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_3" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_3.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_4" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_4.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_5" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_5.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_6" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_6.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_7" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_7.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_8" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_8.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_9" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_9.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_10" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_10.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_11" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_11.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_12" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_12.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_13" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_13.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_14" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_14.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_15" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_15.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_16" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_16.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_17" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_17.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_18" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_18.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_19" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_19.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_20" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_20.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_21" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_21.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_22" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_22.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_23" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_23.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_24" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_24.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_25" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_25.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_26" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_26.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_27" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_27.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_28" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_28.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_29" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_29.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_30" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_30.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_31" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_31.obj" scale="0.525 0.525 0.525" />
+    <texture type="2d" name="ramekin_deep_colors_texture" file="../45oz_RAMEKIN_ASST_DEEP_COLORS/texture.png" />
+    <material name="ramekin_deep_colors_material_0" texture="ramekin_deep_colors_texture" specular="0.5" shininess="0.5" />
+    <mesh name="ramekin_deep_colors_model" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_0" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_0.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_1" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_1.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_2" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_2.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_3" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_3.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_4" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_4.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_5" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_5.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_6" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_6.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_7" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_7.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_8" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_8.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_9" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_9.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_10" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_10.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_11" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_11.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_12" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_12.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_13" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_13.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_14" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_14.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_15" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_15.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_16" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_16.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_17" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_17.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_18" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_18.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_19" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_19.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_20" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_20.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_21" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_21.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_22" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_22.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_23" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_23.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_24" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_24.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_25" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_25.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_26" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_26.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_27" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_27.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_28" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_28.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_29" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_29.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_30" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_30.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_31" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_31.obj" scale="0.75 0.75 0.75" />
+    <texture type="2d" name="dino_5_texture" file="../Dino_5/texture.png" />
+    <material name="dino_5_material_0" texture="dino_5_texture" specular="0.5" shininess="0.5" />
+    <mesh name="dino_5_model" file="../../Dino_5/model.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_0" file="../../Dino_5/model_collision_0.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_1" file="../../Dino_5/model_collision_1.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_2" file="../../Dino_5/model_collision_2.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_3" file="../../Dino_5/model_collision_3.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_4" file="../../Dino_5/model_collision_4.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_5" file="../../Dino_5/model_collision_5.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_6" file="../../Dino_5/model_collision_6.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_7" file="../../Dino_5/model_collision_7.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_8" file="../../Dino_5/model_collision_8.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_9" file="../../Dino_5/model_collision_9.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_10" file="../../Dino_5/model_collision_10.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_11" file="../../Dino_5/model_collision_11.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_12" file="../../Dino_5/model_collision_12.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_13" file="../../Dino_5/model_collision_13.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_14" file="../../Dino_5/model_collision_14.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_15" file="../../Dino_5/model_collision_15.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_16" file="../../Dino_5/model_collision_16.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_17" file="../../Dino_5/model_collision_17.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_18" file="../../Dino_5/model_collision_18.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_19" file="../../Dino_5/model_collision_19.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_20" file="../../Dino_5/model_collision_20.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_21" file="../../Dino_5/model_collision_21.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_22" file="../../Dino_5/model_collision_22.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_23" file="../../Dino_5/model_collision_23.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_24" file="../../Dino_5/model_collision_24.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_25" file="../../Dino_5/model_collision_25.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_26" file="../../Dino_5/model_collision_26.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_27" file="../../Dino_5/model_collision_27.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_28" file="../../Dino_5/model_collision_28.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_29" file="../../Dino_5/model_collision_29.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_30" file="../../Dino_5/model_collision_30.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_31" file="../../Dino_5/model_collision_31.obj" scale="0.56 0.56 0.56" />
+    <texture type="2d" name="philips_sonicare_box_texture" file="../Philips_Sonicare_Tooth_Brush_2_count/texture.png" />
+    <material name="philips_sonicare_box_material_0" texture="philips_sonicare_box_texture" specular="0.5" shininess="0.5" />
+    <mesh name="philips_sonicare_box_model" file="../../Philips_Sonicare_Tooth_Brush_2_count/model.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_0" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_0.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_1" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_1.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_2" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_2.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_3" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_3.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_4" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_4.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_5" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_5.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_6" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_6.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_7" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_7.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_8" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_8.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_9" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_9.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_10" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_10.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_11" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_11.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_12" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_12.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_13" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_13.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_14" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_14.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_15" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_15.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_16" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_16.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_17" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_17.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_18" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_18.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_19" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_19.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_20" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_20.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_21" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_21.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_22" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_22.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_23" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_23.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_24" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_24.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_25" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_25.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_26" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_26.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_27" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_27.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_28" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_28.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_29" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_29.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_30" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_30.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_31" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_31.obj" scale="0.4 0.4 0.4" />
+    <texture type="2d" name="grandfather_doll_texture" file="../GRANDFATHER_DOLL/texture.png" />
+    <material name="grandfather_doll_material_0" texture="grandfather_doll_texture" specular="0.5" shininess="0.5" />
+    <mesh name="grandfather_doll_model" file="../../GRANDFATHER_DOLL/model.obj" />
+    <mesh name="grandfather_doll_collision_0" file="../../GRANDFATHER_DOLL/model_collision_0.obj" />
+    <mesh name="grandfather_doll_collision_1" file="../../GRANDFATHER_DOLL/model_collision_1.obj" />
+    <mesh name="grandfather_doll_collision_2" file="../../GRANDFATHER_DOLL/model_collision_2.obj" />
+    <mesh name="grandfather_doll_collision_3" file="../../GRANDFATHER_DOLL/model_collision_3.obj" />
+    <mesh name="grandfather_doll_collision_4" file="../../GRANDFATHER_DOLL/model_collision_4.obj" />
+    <mesh name="grandfather_doll_collision_5" file="../../GRANDFATHER_DOLL/model_collision_5.obj" />
+    <mesh name="grandfather_doll_collision_6" file="../../GRANDFATHER_DOLL/model_collision_6.obj" />
+    <mesh name="grandfather_doll_collision_7" file="../../GRANDFATHER_DOLL/model_collision_7.obj" />
+    <mesh name="grandfather_doll_collision_8" file="../../GRANDFATHER_DOLL/model_collision_8.obj" />
+    <mesh name="grandfather_doll_collision_9" file="../../GRANDFATHER_DOLL/model_collision_9.obj" />
+    <mesh name="grandfather_doll_collision_10" file="../../GRANDFATHER_DOLL/model_collision_10.obj" />
+    <mesh name="grandfather_doll_collision_11" file="../../GRANDFATHER_DOLL/model_collision_11.obj" />
+    <mesh name="grandfather_doll_collision_12" file="../../GRANDFATHER_DOLL/model_collision_12.obj" />
+    <mesh name="grandfather_doll_collision_13" file="../../GRANDFATHER_DOLL/model_collision_13.obj" />
+    <mesh name="grandfather_doll_collision_14" file="../../GRANDFATHER_DOLL/model_collision_14.obj" />
+    <mesh name="grandfather_doll_collision_15" file="../../GRANDFATHER_DOLL/model_collision_15.obj" />
+    <mesh name="grandfather_doll_collision_16" file="../../GRANDFATHER_DOLL/model_collision_16.obj" />
+    <mesh name="grandfather_doll_collision_17" file="../../GRANDFATHER_DOLL/model_collision_17.obj" />
+    <mesh name="grandfather_doll_collision_18" file="../../GRANDFATHER_DOLL/model_collision_18.obj" />
+    <mesh name="grandfather_doll_collision_19" file="../../GRANDFATHER_DOLL/model_collision_19.obj" />
+    <mesh name="grandfather_doll_collision_20" file="../../GRANDFATHER_DOLL/model_collision_20.obj" />
+    <mesh name="grandfather_doll_collision_21" file="../../GRANDFATHER_DOLL/model_collision_21.obj" />
+    <mesh name="grandfather_doll_collision_22" file="../../GRANDFATHER_DOLL/model_collision_22.obj" />
+    <mesh name="grandfather_doll_collision_23" file="../../GRANDFATHER_DOLL/model_collision_23.obj" />
+    <mesh name="grandfather_doll_collision_24" file="../../GRANDFATHER_DOLL/model_collision_24.obj" />
+    <mesh name="grandfather_doll_collision_25" file="../../GRANDFATHER_DOLL/model_collision_25.obj" />
+    <mesh name="grandfather_doll_collision_26" file="../../GRANDFATHER_DOLL/model_collision_26.obj" />
+    <mesh name="grandfather_doll_collision_27" file="../../GRANDFATHER_DOLL/model_collision_27.obj" />
+    <mesh name="grandfather_doll_collision_28" file="../../GRANDFATHER_DOLL/model_collision_28.obj" />
+    <mesh name="grandfather_doll_collision_29" file="../../GRANDFATHER_DOLL/model_collision_29.obj" />
+    <mesh name="grandfather_doll_collision_30" file="../../GRANDFATHER_DOLL/model_collision_30.obj" />
+    <mesh name="grandfather_doll_collision_31" file="../../GRANDFATHER_DOLL/model_collision_31.obj" />
+    <texture type="2d" name="granimals_wagon_texture" file="../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/texture.png" />
+    <material name="granimals_wagon_material_0" texture="granimals_wagon_texture" specular="0.5" shininess="0.5" />
+    <mesh name="granimals_wagon_model" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model.obj" />
+    <mesh name="granimals_wagon_collision_0" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_0.obj" />
+    <mesh name="granimals_wagon_collision_1" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_1.obj" />
+    <mesh name="granimals_wagon_collision_2" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_2.obj" />
+    <mesh name="granimals_wagon_collision_3" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_3.obj" />
+    <mesh name="granimals_wagon_collision_4" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_4.obj" />
+    <mesh name="granimals_wagon_collision_5" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_5.obj" />
+    <mesh name="granimals_wagon_collision_6" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_6.obj" />
+    <mesh name="granimals_wagon_collision_7" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_7.obj" />
+    <mesh name="granimals_wagon_collision_8" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_8.obj" />
+    <mesh name="granimals_wagon_collision_9" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_9.obj" />
+    <mesh name="granimals_wagon_collision_10" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_10.obj" />
+    <mesh name="granimals_wagon_collision_11" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_11.obj" />
+    <mesh name="granimals_wagon_collision_12" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_12.obj" />
+    <mesh name="granimals_wagon_collision_13" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_13.obj" />
+    <mesh name="granimals_wagon_collision_14" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_14.obj" />
+    <mesh name="granimals_wagon_collision_15" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_15.obj" />
+    <mesh name="granimals_wagon_collision_16" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_16.obj" />
+    <mesh name="granimals_wagon_collision_17" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_17.obj" />
+    <mesh name="granimals_wagon_collision_18" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_18.obj" />
+    <mesh name="granimals_wagon_collision_19" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_19.obj" />
+    <mesh name="granimals_wagon_collision_20" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_20.obj" />
+    <mesh name="granimals_wagon_collision_21" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_21.obj" />
+    <mesh name="granimals_wagon_collision_22" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_22.obj" />
+    <mesh name="granimals_wagon_collision_23" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_23.obj" />
+    <mesh name="granimals_wagon_collision_24" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_24.obj" />
+    <mesh name="granimals_wagon_collision_25" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_25.obj" />
+    <mesh name="granimals_wagon_collision_26" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_26.obj" />
+    <mesh name="granimals_wagon_collision_27" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_27.obj" />
+    <mesh name="granimals_wagon_collision_28" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_28.obj" />
+    <mesh name="granimals_wagon_collision_29" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_29.obj" />
+    <mesh name="granimals_wagon_collision_30" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_30.obj" />
+    <mesh name="granimals_wagon_collision_31" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_31.obj" />
+    <texture type="2d" name="stacking_bear_texture" file="../STACKING_BEAR/texture.png" />
+    <material name="stacking_bear_material_0" texture="stacking_bear_texture" specular="0.5" shininess="0.5" />
+    <mesh name="stacking_bear_model" file="../../STACKING_BEAR/model.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_0" file="../../STACKING_BEAR/model_collision_0.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_1" file="../../STACKING_BEAR/model_collision_1.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_2" file="../../STACKING_BEAR/model_collision_2.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_3" file="../../STACKING_BEAR/model_collision_3.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_4" file="../../STACKING_BEAR/model_collision_4.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_5" file="../../STACKING_BEAR/model_collision_5.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_6" file="../../STACKING_BEAR/model_collision_6.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_7" file="../../STACKING_BEAR/model_collision_7.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_8" file="../../STACKING_BEAR/model_collision_8.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_9" file="../../STACKING_BEAR/model_collision_9.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_10" file="../../STACKING_BEAR/model_collision_10.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_11" file="../../STACKING_BEAR/model_collision_11.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_12" file="../../STACKING_BEAR/model_collision_12.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_13" file="../../STACKING_BEAR/model_collision_13.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_14" file="../../STACKING_BEAR/model_collision_14.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_15" file="../../STACKING_BEAR/model_collision_15.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_16" file="../../STACKING_BEAR/model_collision_16.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_17" file="../../STACKING_BEAR/model_collision_17.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_18" file="../../STACKING_BEAR/model_collision_18.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_19" file="../../STACKING_BEAR/model_collision_19.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_20" file="../../STACKING_BEAR/model_collision_20.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_21" file="../../STACKING_BEAR/model_collision_21.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_22" file="../../STACKING_BEAR/model_collision_22.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_23" file="../../STACKING_BEAR/model_collision_23.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_24" file="../../STACKING_BEAR/model_collision_24.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_25" file="../../STACKING_BEAR/model_collision_25.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_26" file="../../STACKING_BEAR/model_collision_26.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_27" file="../../STACKING_BEAR/model_collision_27.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_28" file="../../STACKING_BEAR/model_collision_28.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_29" file="../../STACKING_BEAR/model_collision_29.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_30" file="../../STACKING_BEAR/model_collision_30.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_31" file="../../STACKING_BEAR/model_collision_31.obj" scale="0.7 0.7 0.7" />
+    <texture type="2d" name="talking_thomas_texture" file="../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/texture.png" />
+    <material name="talking_thomas_material_0" texture="talking_thomas_texture" specular="0.5" shininess="0.5" />
+    <mesh name="talking_thomas_model" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model.obj" />
+    <mesh name="talking_thomas_collision_0" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_0.obj" />
+    <mesh name="talking_thomas_collision_1" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_1.obj" />
+    <mesh name="talking_thomas_collision_2" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_2.obj" />
+    <mesh name="talking_thomas_collision_3" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_3.obj" />
+    <mesh name="talking_thomas_collision_4" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_4.obj" />
+    <mesh name="talking_thomas_collision_5" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_5.obj" />
+    <mesh name="talking_thomas_collision_6" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_6.obj" />
+    <mesh name="talking_thomas_collision_7" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_7.obj" />
+    <mesh name="talking_thomas_collision_8" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_8.obj" />
+    <mesh name="talking_thomas_collision_9" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_9.obj" />
+    <mesh name="talking_thomas_collision_10" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_10.obj" />
+    <mesh name="talking_thomas_collision_11" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_11.obj" />
+    <mesh name="talking_thomas_collision_12" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_12.obj" />
+    <mesh name="talking_thomas_collision_13" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_13.obj" />
+    <mesh name="talking_thomas_collision_14" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_14.obj" />
+    <mesh name="talking_thomas_collision_15" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_15.obj" />
+    <mesh name="talking_thomas_collision_16" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_16.obj" />
+    <mesh name="talking_thomas_collision_17" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_17.obj" />
+    <mesh name="talking_thomas_collision_18" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_18.obj" />
+    <mesh name="talking_thomas_collision_19" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_19.obj" />
+    <mesh name="talking_thomas_collision_20" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_20.obj" />
+    <mesh name="talking_thomas_collision_21" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_21.obj" />
+    <mesh name="talking_thomas_collision_22" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_22.obj" />
+    <mesh name="talking_thomas_collision_23" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_23.obj" />
+    <mesh name="talking_thomas_collision_24" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_24.obj" />
+    <mesh name="talking_thomas_collision_25" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_25.obj" />
+    <mesh name="talking_thomas_collision_26" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_26.obj" />
+    <mesh name="talking_thomas_collision_27" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_27.obj" />
+    <mesh name="talking_thomas_collision_28" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_28.obj" />
+    <mesh name="talking_thomas_collision_29" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_29.obj" />
+    <mesh name="talking_thomas_collision_30" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_30.obj" />
+    <mesh name="talking_thomas_collision_31" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_31.obj" />
+  </asset>
+  <worldbody>
+    <light name="left_table_key_light" pos="-0.6 0.3 2.0" dir="0.3 0.15 -1" directional="true" diffuse="0.8 0.8 0.75" />
+    <light name="left_table_fill_light" pos="0.8 1.1 1.4" dir="-0.4 -0.35 -1" directional="true" diffuse="0.25 0.28 0.32" />
+    <geom name="floor_left_table" size="0 0 0.05" type="plane" material="groundplane_left_table" />
+    <camera name="left_table_overview" pos="-0.95 1.12 0.92" xyaxes="-0.839 -0.544 0 0.303 -0.468 0.830" fovy="54" />
+    <camera name="left_arm_table_front" pos="-0.08 1.28 0.74" xyaxes="-1 0 0 0 0.43 0.903" fovy="60" />
+    <camera name="object_table_front_camera" pos="-0.06 0.10 0.68" xyaxes="1 0 0 0 0.371391 0.928477" fovy="70" />
+    <camera name="object_table_back_camera" pos="-0.06 0.78 0.68" xyaxes="-1 0 0 0 -0.301131 0.953583" fovy="70" />
+    <camera name="object_table_left_camera" pos="-0.36 0.34 0.68" xyaxes="-0.039968 -0.999201 0 0.432104 -0.017284 0.901658" fovy="70" />
+    <camera name="object_table_right_camera" pos="0.28 0.41 0.68" xyaxes="-0.029399 0.999568 0 -0.332548 -0.009781 0.943035" fovy="70" />
+    <geom name="robot_base_pedestal" type="box" pos="0 0 0.125" size="0.18 0.18 0.125" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="left_table_top_collision" type="box" pos="0.08 0.45 0.475" size="0.32 0.28 0.025" material="left_table_top" friction="1.2 0.02 0.001" />
+    <geom name="left_table_leg_1" type="box" pos="-0.19 0.21 0.235" size="0.03 0.03 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="left_table_leg_2" type="box" pos="0.35 0.21 0.235" size="0.03 0.03 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="left_table_leg_3" type="box" pos="-0.19 0.69 0.235" size="0.03 0.03 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="left_table_leg_4" type="box" pos="0.35 0.69 0.235" size="0.03 0.03 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="target_table_top_collision" type="box" pos="-0.62 0.00 0.475" size="0.26 0.30 0.025" material="left_table_top" friction="1.2 0.02 0.001" />
+    <geom name="target_table_leg_1" type="box" pos="-0.83 -0.25 0.235" size="0.025 0.025 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="target_table_leg_2" type="box" pos="-0.41 -0.25 0.235" size="0.025 0.025 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="target_table_leg_3" type="box" pos="-0.83 0.25 0.235" size="0.025 0.025 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="target_table_leg_4" type="box" pos="-0.41 0.25 0.235" size="0.025 0.025 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="class_zone_red" type="box" pos="-0.50 -0.19 0.503" size="0.13 0.09 0.003" material="zone_red" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_red_front_border" type="box" pos="-0.50 -0.284 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_red_back_border" type="box" pos="-0.50 -0.096 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_red_left_border" type="box" pos="-0.634 -0.19 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_red_right_border" type="box" pos="-0.366 -0.19 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <site name="class_zone_red_center" pos="-0.50 -0.19 0.515" size="0.01" rgba="1 1 1 0.35" type="sphere" group="4" />
+    <geom name="class_zone_yellow" type="box" pos="-0.50 0.00 0.503" size="0.13 0.09 0.003" material="zone_yellow" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_yellow_front_border" type="box" pos="-0.50 -0.094 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_yellow_back_border" type="box" pos="-0.50 0.094 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_yellow_left_border" type="box" pos="-0.634 0.00 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_yellow_right_border" type="box" pos="-0.366 0.00 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <site name="class_zone_yellow_center" pos="-0.50 0.00 0.515" size="0.01" rgba="1 1 1 0.35" type="sphere" group="4" />
+    <geom name="class_zone_blue" type="box" pos="-0.50 0.19 0.503" size="0.13 0.09 0.003" material="zone_blue" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_blue_front_border" type="box" pos="-0.50 0.096 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_blue_back_border" type="box" pos="-0.50 0.284 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_blue_left_border" type="box" pos="-0.634 0.19 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_blue_right_border" type="box" pos="-0.366 0.19 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <site name="class_zone_blue_center" pos="-0.50 0.19 0.515" size="0.01" rgba="1 1 1 0.35" type="sphere" group="4" />
+    <site name="object_table_center" pos="0.08 0.49 0.515" size="0.012" rgba="1 1 1 0.15" type="sphere" group="4" />
+    <body name="cole_hardware_mug" pos="-0.17033187 0.24287539 0.50001000" quat="0.81915204 0 0 -0.57357644">
+      <freejoint name="cole_hardware_mug_freejoint" />
+      <inertial pos="0 0 0" quat="1 0 0 0" mass="0.0675" diaginertia="0.000101545 9.79861e-05 6.99977e-05" />
+      <site name="cole_hardware_mug_grasp_site" pos="0 0 0" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="cole_hardware_mug_visual" material="cole_hardware_mug_material_0" mesh="cole_hardware_mug_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="cole_hardware_mug_collision_0" type="mesh" mesh="cole_hardware_mug_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_1" type="mesh" mesh="cole_hardware_mug_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_2" type="mesh" mesh="cole_hardware_mug_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_3" type="mesh" mesh="cole_hardware_mug_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_4" type="mesh" mesh="cole_hardware_mug_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_5" type="mesh" mesh="cole_hardware_mug_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_6" type="mesh" mesh="cole_hardware_mug_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_7" type="mesh" mesh="cole_hardware_mug_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_8" type="mesh" mesh="cole_hardware_mug_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_9" type="mesh" mesh="cole_hardware_mug_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_10" type="mesh" mesh="cole_hardware_mug_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_11" type="mesh" mesh="cole_hardware_mug_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_12" type="mesh" mesh="cole_hardware_mug_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_13" type="mesh" mesh="cole_hardware_mug_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_14" type="mesh" mesh="cole_hardware_mug_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_15" type="mesh" mesh="cole_hardware_mug_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_16" type="mesh" mesh="cole_hardware_mug_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_17" type="mesh" mesh="cole_hardware_mug_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_18" type="mesh" mesh="cole_hardware_mug_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_19" type="mesh" mesh="cole_hardware_mug_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_20" type="mesh" mesh="cole_hardware_mug_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_21" type="mesh" mesh="cole_hardware_mug_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_22" type="mesh" mesh="cole_hardware_mug_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_23" type="mesh" mesh="cole_hardware_mug_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_24" type="mesh" mesh="cole_hardware_mug_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_25" type="mesh" mesh="cole_hardware_mug_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_26" type="mesh" mesh="cole_hardware_mug_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_27" type="mesh" mesh="cole_hardware_mug_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_28" type="mesh" mesh="cole_hardware_mug_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_29" type="mesh" mesh="cole_hardware_mug_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_30" type="mesh" mesh="cole_hardware_mug_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_31" type="mesh" mesh="cole_hardware_mug_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="ramekin_deep_colors" pos="-0.07287016 0.25220702 0.50003000" quat="0.81915204 0 0 0.57357644">
+      <freejoint name="ramekin_deep_colors_freejoint" />
+      <inertial pos="0 0 0" quat="1 0 0 0" mass="0.0675" diaginertia="0.000101545 9.79861e-05 6.99977e-05" />
+      <site name="ramekin_deep_colors_grasp_site" pos="0 0 0" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="ramekin_deep_colors_visual" material="ramekin_deep_colors_material_0" mesh="ramekin_deep_colors_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="ramekin_deep_colors_collision_0" type="mesh" mesh="ramekin_deep_colors_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_1" type="mesh" mesh="ramekin_deep_colors_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_2" type="mesh" mesh="ramekin_deep_colors_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_3" type="mesh" mesh="ramekin_deep_colors_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_4" type="mesh" mesh="ramekin_deep_colors_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_5" type="mesh" mesh="ramekin_deep_colors_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_6" type="mesh" mesh="ramekin_deep_colors_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_7" type="mesh" mesh="ramekin_deep_colors_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_8" type="mesh" mesh="ramekin_deep_colors_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_9" type="mesh" mesh="ramekin_deep_colors_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_10" type="mesh" mesh="ramekin_deep_colors_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_11" type="mesh" mesh="ramekin_deep_colors_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_12" type="mesh" mesh="ramekin_deep_colors_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_13" type="mesh" mesh="ramekin_deep_colors_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_14" type="mesh" mesh="ramekin_deep_colors_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_15" type="mesh" mesh="ramekin_deep_colors_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_16" type="mesh" mesh="ramekin_deep_colors_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_17" type="mesh" mesh="ramekin_deep_colors_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_18" type="mesh" mesh="ramekin_deep_colors_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_19" type="mesh" mesh="ramekin_deep_colors_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_20" type="mesh" mesh="ramekin_deep_colors_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_21" type="mesh" mesh="ramekin_deep_colors_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_22" type="mesh" mesh="ramekin_deep_colors_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_23" type="mesh" mesh="ramekin_deep_colors_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_24" type="mesh" mesh="ramekin_deep_colors_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_25" type="mesh" mesh="ramekin_deep_colors_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_26" type="mesh" mesh="ramekin_deep_colors_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_27" type="mesh" mesh="ramekin_deep_colors_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_28" type="mesh" mesh="ramekin_deep_colors_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_29" type="mesh" mesh="ramekin_deep_colors_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_30" type="mesh" mesh="ramekin_deep_colors_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_31" type="mesh" mesh="ramekin_deep_colors_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="dino_5" pos="-0.07921870 0.43798473 0.50002000" quat="0.30070580 0 0 0.95371695">
+      <freejoint name="dino_5_freejoint" />
+      <inertial pos="0 0 0.056" quat="1 0 0 0" mass="0.08" diaginertia="0.00018 0.00016 0.00008" />
+      <site name="dino_5_grasp_site" pos="0 0 0.06" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="dino_5_visual" material="dino_5_material_0" mesh="dino_5_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="dino_5_collision_0" type="mesh" mesh="dino_5_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_1" type="mesh" mesh="dino_5_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_2" type="mesh" mesh="dino_5_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_3" type="mesh" mesh="dino_5_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_4" type="mesh" mesh="dino_5_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_5" type="mesh" mesh="dino_5_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_6" type="mesh" mesh="dino_5_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_7" type="mesh" mesh="dino_5_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_8" type="mesh" mesh="dino_5_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_9" type="mesh" mesh="dino_5_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_10" type="mesh" mesh="dino_5_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_11" type="mesh" mesh="dino_5_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_12" type="mesh" mesh="dino_5_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_13" type="mesh" mesh="dino_5_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_14" type="mesh" mesh="dino_5_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_15" type="mesh" mesh="dino_5_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_16" type="mesh" mesh="dino_5_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_17" type="mesh" mesh="dino_5_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_18" type="mesh" mesh="dino_5_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_19" type="mesh" mesh="dino_5_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_20" type="mesh" mesh="dino_5_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_21" type="mesh" mesh="dino_5_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_22" type="mesh" mesh="dino_5_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_23" type="mesh" mesh="dino_5_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_24" type="mesh" mesh="dino_5_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_25" type="mesh" mesh="dino_5_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_26" type="mesh" mesh="dino_5_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_27" type="mesh" mesh="dino_5_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_28" type="mesh" mesh="dino_5_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_29" type="mesh" mesh="dino_5_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_30" type="mesh" mesh="dino_5_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_31" type="mesh" mesh="dino_5_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="philips_sonicare_box" pos="-0.22499980 0.35491112 0.50000000" quat="0.97629601 0 0 0.21643961">
+      <freejoint name="philips_sonicare_box_freejoint" />
+      <inertial pos="0 0 0" quat="1 0 0 0" mass="0.0275" diaginertia="5.05291e-05 3.90983e-05 2.33233e-05" />
+      <site name="philips_sonicare_box_grasp_site" pos="0 0 0" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="philips_sonicare_box_visual" material="philips_sonicare_box_material_0" mesh="philips_sonicare_box_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="philips_sonicare_box_collision_0" type="mesh" mesh="philips_sonicare_box_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_1" type="mesh" mesh="philips_sonicare_box_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_2" type="mesh" mesh="philips_sonicare_box_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_3" type="mesh" mesh="philips_sonicare_box_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_4" type="mesh" mesh="philips_sonicare_box_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_5" type="mesh" mesh="philips_sonicare_box_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_6" type="mesh" mesh="philips_sonicare_box_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_7" type="mesh" mesh="philips_sonicare_box_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_8" type="mesh" mesh="philips_sonicare_box_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_9" type="mesh" mesh="philips_sonicare_box_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_10" type="mesh" mesh="philips_sonicare_box_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_11" type="mesh" mesh="philips_sonicare_box_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_12" type="mesh" mesh="philips_sonicare_box_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_13" type="mesh" mesh="philips_sonicare_box_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_14" type="mesh" mesh="philips_sonicare_box_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_15" type="mesh" mesh="philips_sonicare_box_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_16" type="mesh" mesh="philips_sonicare_box_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_17" type="mesh" mesh="philips_sonicare_box_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_18" type="mesh" mesh="philips_sonicare_box_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_19" type="mesh" mesh="philips_sonicare_box_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_20" type="mesh" mesh="philips_sonicare_box_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_21" type="mesh" mesh="philips_sonicare_box_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_22" type="mesh" mesh="philips_sonicare_box_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_23" type="mesh" mesh="philips_sonicare_box_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_24" type="mesh" mesh="philips_sonicare_box_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_25" type="mesh" mesh="philips_sonicare_box_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_26" type="mesh" mesh="philips_sonicare_box_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_27" type="mesh" mesh="philips_sonicare_box_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_28" type="mesh" mesh="philips_sonicare_box_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_29" type="mesh" mesh="philips_sonicare_box_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_30" type="mesh" mesh="philips_sonicare_box_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_31" type="mesh" mesh="philips_sonicare_box_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="grandfather_doll" pos="0.05557679 0.41254447 0.50000000" quat="0.98480775 0 0 -0.17364818">
+      <freejoint name="grandfather_doll_freejoint" />
+      <inertial pos="0 0 0.065" quat="1 0 0 0" mass="0.06" diaginertia="0.00011 0.00010 0.00004" />
+      <site name="grandfather_doll_grasp_site" pos="0 0 0.07" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="grandfather_doll_visual" material="grandfather_doll_material_0" mesh="grandfather_doll_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="grandfather_doll_collision_0" type="mesh" mesh="grandfather_doll_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_1" type="mesh" mesh="grandfather_doll_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_2" type="mesh" mesh="grandfather_doll_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_3" type="mesh" mesh="grandfather_doll_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_4" type="mesh" mesh="grandfather_doll_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_5" type="mesh" mesh="grandfather_doll_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_6" type="mesh" mesh="grandfather_doll_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_7" type="mesh" mesh="grandfather_doll_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_8" type="mesh" mesh="grandfather_doll_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_9" type="mesh" mesh="grandfather_doll_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_10" type="mesh" mesh="grandfather_doll_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_11" type="mesh" mesh="grandfather_doll_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_12" type="mesh" mesh="grandfather_doll_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_13" type="mesh" mesh="grandfather_doll_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_14" type="mesh" mesh="grandfather_doll_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_15" type="mesh" mesh="grandfather_doll_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_16" type="mesh" mesh="grandfather_doll_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_17" type="mesh" mesh="grandfather_doll_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_18" type="mesh" mesh="grandfather_doll_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_19" type="mesh" mesh="grandfather_doll_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_20" type="mesh" mesh="grandfather_doll_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_21" type="mesh" mesh="grandfather_doll_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_22" type="mesh" mesh="grandfather_doll_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_23" type="mesh" mesh="grandfather_doll_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_24" type="mesh" mesh="grandfather_doll_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_25" type="mesh" mesh="grandfather_doll_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_26" type="mesh" mesh="grandfather_doll_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_27" type="mesh" mesh="grandfather_doll_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_28" type="mesh" mesh="grandfather_doll_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_29" type="mesh" mesh="grandfather_doll_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_30" type="mesh" mesh="grandfather_doll_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_31" type="mesh" mesh="grandfather_doll_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="granimals_wagon" pos="-0.00525974 0.35321281 0.50002000" quat="1.00000000 0 0 0.00000000">
+      <freejoint name="granimals_wagon_freejoint" />
+      <inertial pos="0 0 0.025" quat="1 0 0 0" mass="0.09" diaginertia="0.00012 0.00010 0.00007" />
+      <site name="granimals_wagon_grasp_site" pos="0 0 0.035" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="granimals_wagon_visual" material="granimals_wagon_material_0" mesh="granimals_wagon_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="granimals_wagon_collision_0" type="mesh" mesh="granimals_wagon_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_1" type="mesh" mesh="granimals_wagon_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_2" type="mesh" mesh="granimals_wagon_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_3" type="mesh" mesh="granimals_wagon_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_4" type="mesh" mesh="granimals_wagon_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_5" type="mesh" mesh="granimals_wagon_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_6" type="mesh" mesh="granimals_wagon_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_7" type="mesh" mesh="granimals_wagon_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_8" type="mesh" mesh="granimals_wagon_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_9" type="mesh" mesh="granimals_wagon_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_10" type="mesh" mesh="granimals_wagon_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_11" type="mesh" mesh="granimals_wagon_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_12" type="mesh" mesh="granimals_wagon_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_13" type="mesh" mesh="granimals_wagon_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_14" type="mesh" mesh="granimals_wagon_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_15" type="mesh" mesh="granimals_wagon_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_16" type="mesh" mesh="granimals_wagon_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_17" type="mesh" mesh="granimals_wagon_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_18" type="mesh" mesh="granimals_wagon_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_19" type="mesh" mesh="granimals_wagon_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_20" type="mesh" mesh="granimals_wagon_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_21" type="mesh" mesh="granimals_wagon_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_22" type="mesh" mesh="granimals_wagon_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_23" type="mesh" mesh="granimals_wagon_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_24" type="mesh" mesh="granimals_wagon_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_25" type="mesh" mesh="granimals_wagon_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_26" type="mesh" mesh="granimals_wagon_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_27" type="mesh" mesh="granimals_wagon_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_28" type="mesh" mesh="granimals_wagon_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_29" type="mesh" mesh="granimals_wagon_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_30" type="mesh" mesh="granimals_wagon_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_31" type="mesh" mesh="granimals_wagon_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="stacking_bear" pos="-0.16091875 0.45675652 0.49998000" quat="0.90630779 0 0 -0.42261826">
+      <freejoint name="stacking_bear_freejoint" />
+      <inertial pos="0 0 0.089" quat="1 0 0 0" mass="0.07" diaginertia="0.00014 0.00013 0.00008" />
+      <site name="stacking_bear_grasp_site" pos="0 0 0.09" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="stacking_bear_visual" material="stacking_bear_material_0" mesh="stacking_bear_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="stacking_bear_collision_0" type="mesh" mesh="stacking_bear_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_1" type="mesh" mesh="stacking_bear_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_2" type="mesh" mesh="stacking_bear_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_3" type="mesh" mesh="stacking_bear_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_4" type="mesh" mesh="stacking_bear_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_5" type="mesh" mesh="stacking_bear_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_6" type="mesh" mesh="stacking_bear_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_7" type="mesh" mesh="stacking_bear_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_8" type="mesh" mesh="stacking_bear_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_9" type="mesh" mesh="stacking_bear_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_10" type="mesh" mesh="stacking_bear_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_11" type="mesh" mesh="stacking_bear_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_12" type="mesh" mesh="stacking_bear_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_13" type="mesh" mesh="stacking_bear_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_14" type="mesh" mesh="stacking_bear_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_15" type="mesh" mesh="stacking_bear_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_16" type="mesh" mesh="stacking_bear_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_17" type="mesh" mesh="stacking_bear_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_18" type="mesh" mesh="stacking_bear_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_19" type="mesh" mesh="stacking_bear_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_20" type="mesh" mesh="stacking_bear_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_21" type="mesh" mesh="stacking_bear_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_22" type="mesh" mesh="stacking_bear_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_23" type="mesh" mesh="stacking_bear_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_24" type="mesh" mesh="stacking_bear_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_25" type="mesh" mesh="stacking_bear_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_26" type="mesh" mesh="stacking_bear_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_27" type="mesh" mesh="stacking_bear_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_28" type="mesh" mesh="stacking_bear_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_29" type="mesh" mesh="stacking_bear_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_30" type="mesh" mesh="stacking_bear_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_31" type="mesh" mesh="stacking_bear_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="talking_thomas" pos="0.04963092 0.25836416 0.49999000" quat="0.86602540 0 0 0.50000000">
+      <freejoint name="talking_thomas_freejoint" />
+      <inertial pos="0 0 0.025" quat="1 0 0 0" mass="0.08" diaginertia="0.00009 0.00008 0.00004" />
+      <site name="talking_thomas_grasp_site" pos="0 0 0.03" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="talking_thomas_visual" material="talking_thomas_material_0" mesh="talking_thomas_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="talking_thomas_collision_0" type="mesh" mesh="talking_thomas_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_1" type="mesh" mesh="talking_thomas_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_2" type="mesh" mesh="talking_thomas_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_3" type="mesh" mesh="talking_thomas_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_4" type="mesh" mesh="talking_thomas_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_5" type="mesh" mesh="talking_thomas_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_6" type="mesh" mesh="talking_thomas_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_7" type="mesh" mesh="talking_thomas_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_8" type="mesh" mesh="talking_thomas_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_9" type="mesh" mesh="talking_thomas_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_10" type="mesh" mesh="talking_thomas_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_11" type="mesh" mesh="talking_thomas_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_12" type="mesh" mesh="talking_thomas_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_13" type="mesh" mesh="talking_thomas_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_14" type="mesh" mesh="talking_thomas_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_15" type="mesh" mesh="talking_thomas_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_16" type="mesh" mesh="talking_thomas_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_17" type="mesh" mesh="talking_thomas_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_18" type="mesh" mesh="talking_thomas_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_19" type="mesh" mesh="talking_thomas_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_20" type="mesh" mesh="talking_thomas_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_21" type="mesh" mesh="talking_thomas_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_22" type="mesh" mesh="talking_thomas_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_23" type="mesh" mesh="talking_thomas_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_24" type="mesh" mesh="talking_thomas_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_25" type="mesh" mesh="talking_thomas_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_26" type="mesh" mesh="talking_thomas_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_27" type="mesh" mesh="talking_thomas_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_28" type="mesh" mesh="talking_thomas_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_29" type="mesh" mesh="talking_thomas_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_30" type="mesh" mesh="talking_thomas_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_31" type="mesh" mesh="talking_thomas_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+  </worldbody>
+  <keyframe>
+    <key name="left_gripper_88mm_open" ctrl="0 0 0 0 0 0 0 0.044 0.044 0 0 0 0 0 0 0 0 0" />
+  </keyframe>
+</mujoco>

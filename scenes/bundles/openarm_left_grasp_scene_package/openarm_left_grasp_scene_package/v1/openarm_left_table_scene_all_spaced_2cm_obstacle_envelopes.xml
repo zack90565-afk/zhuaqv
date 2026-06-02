@@ -1,0 +1,1423 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="openarm left arm table scene">
+  <include file="openarm_bimanual_rotated.xml" />
+  <statistic center="-0.20 0.28 0.52" extent="1.0" meansize="0.05" />
+  <option timestep="0.002" gravity="0 0 -9.81">
+    <flag warmstart="enable" />
+  </option>
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0" />
+    <rgba haze="0.15 0.25 0.35 1" />
+    <global azimuth="155" elevation="-18" />
+    <quality shadowsize="8192" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.30 0.45 0.62" rgb2="0 0 0" width="512" height="3072" />
+    <texture type="2d" name="groundplane_left_table" builtin="checker" mark="edge" rgb1="0.20 0.24 0.27" rgb2="0.12 0.15 0.17" markrgb="0.75 0.75 0.75" width="300" height="300" />
+    <material name="groundplane_left_table" texture="groundplane_left_table" texuniform="true" texrepeat="6 6" reflectance="0.12" />
+    <material name="left_table_top" rgba="0.46 0.43 0.38 1" specular="0.25" shininess="0.35" />
+    <material name="left_table_edge" rgba="0.20 0.20 0.21 1" specular="0.15" shininess="0.25" />
+    <material name="zone_red" rgba="0.95 0.18 0.15 0.45" specular="0.1" shininess="0.15" />
+    <material name="zone_yellow" rgba="0.95 0.78 0.12 0.45" specular="0.1" shininess="0.15" />
+    <material name="zone_blue" rgba="0.10 0.38 0.95 0.45" specular="0.1" shininess="0.15" />
+    <material name="zone_border" rgba="0.03 0.03 0.035 1" specular="0.05" shininess="0.1" />
+    <texture type="2d" name="cole_hardware_mug_texture" file="../Cole_Hardware_Mug_Classic_Blue/texture.png" />
+    <material name="cole_hardware_mug_material_0" texture="cole_hardware_mug_texture" specular="0.5" shininess="0.5" />
+    <mesh name="cole_hardware_mug_model" file="../../Cole_Hardware_Mug_Classic_Blue/model.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_0" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_0.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_1" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_1.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_2" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_2.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_3" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_3.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_4" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_4.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_5" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_5.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_6" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_6.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_7" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_7.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_8" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_8.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_9" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_9.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_10" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_10.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_11" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_11.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_12" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_12.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_13" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_13.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_14" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_14.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_15" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_15.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_16" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_16.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_17" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_17.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_18" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_18.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_19" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_19.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_20" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_20.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_21" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_21.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_22" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_22.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_23" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_23.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_24" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_24.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_25" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_25.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_26" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_26.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_27" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_27.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_28" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_28.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_29" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_29.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_30" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_30.obj" scale="0.525 0.525 0.525" />
+    <mesh name="cole_hardware_mug_collision_31" file="../../Cole_Hardware_Mug_Classic_Blue/model_collision_31.obj" scale="0.525 0.525 0.525" />
+    <texture type="2d" name="ramekin_deep_colors_texture" file="../45oz_RAMEKIN_ASST_DEEP_COLORS/texture.png" />
+    <material name="ramekin_deep_colors_material_0" texture="ramekin_deep_colors_texture" specular="0.5" shininess="0.5" />
+    <mesh name="ramekin_deep_colors_model" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_0" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_0.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_1" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_1.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_2" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_2.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_3" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_3.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_4" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_4.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_5" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_5.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_6" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_6.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_7" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_7.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_8" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_8.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_9" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_9.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_10" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_10.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_11" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_11.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_12" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_12.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_13" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_13.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_14" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_14.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_15" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_15.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_16" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_16.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_17" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_17.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_18" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_18.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_19" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_19.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_20" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_20.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_21" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_21.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_22" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_22.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_23" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_23.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_24" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_24.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_25" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_25.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_26" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_26.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_27" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_27.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_28" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_28.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_29" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_29.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_30" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_30.obj" scale="0.75 0.75 0.75" />
+    <mesh name="ramekin_deep_colors_collision_31" file="../../45oz_RAMEKIN_ASST_DEEP_COLORS/model_collision_31.obj" scale="0.75 0.75 0.75" />
+    <texture type="2d" name="dino_5_texture" file="../Dino_5/texture.png" />
+    <material name="dino_5_material_0" texture="dino_5_texture" specular="0.5" shininess="0.5" />
+    <mesh name="dino_5_model" file="../../Dino_5/model.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_0" file="../../Dino_5/model_collision_0.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_1" file="../../Dino_5/model_collision_1.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_2" file="../../Dino_5/model_collision_2.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_3" file="../../Dino_5/model_collision_3.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_4" file="../../Dino_5/model_collision_4.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_5" file="../../Dino_5/model_collision_5.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_6" file="../../Dino_5/model_collision_6.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_7" file="../../Dino_5/model_collision_7.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_8" file="../../Dino_5/model_collision_8.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_9" file="../../Dino_5/model_collision_9.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_10" file="../../Dino_5/model_collision_10.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_11" file="../../Dino_5/model_collision_11.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_12" file="../../Dino_5/model_collision_12.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_13" file="../../Dino_5/model_collision_13.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_14" file="../../Dino_5/model_collision_14.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_15" file="../../Dino_5/model_collision_15.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_16" file="../../Dino_5/model_collision_16.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_17" file="../../Dino_5/model_collision_17.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_18" file="../../Dino_5/model_collision_18.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_19" file="../../Dino_5/model_collision_19.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_20" file="../../Dino_5/model_collision_20.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_21" file="../../Dino_5/model_collision_21.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_22" file="../../Dino_5/model_collision_22.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_23" file="../../Dino_5/model_collision_23.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_24" file="../../Dino_5/model_collision_24.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_25" file="../../Dino_5/model_collision_25.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_26" file="../../Dino_5/model_collision_26.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_27" file="../../Dino_5/model_collision_27.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_28" file="../../Dino_5/model_collision_28.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_29" file="../../Dino_5/model_collision_29.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_30" file="../../Dino_5/model_collision_30.obj" scale="0.56 0.56 0.56" />
+    <mesh name="dino_5_collision_31" file="../../Dino_5/model_collision_31.obj" scale="0.56 0.56 0.56" />
+    <texture type="2d" name="philips_sonicare_box_texture" file="../Philips_Sonicare_Tooth_Brush_2_count/texture.png" />
+    <material name="philips_sonicare_box_material_0" texture="philips_sonicare_box_texture" specular="0.5" shininess="0.5" />
+    <mesh name="philips_sonicare_box_model" file="../../Philips_Sonicare_Tooth_Brush_2_count/model.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_0" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_0.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_1" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_1.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_2" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_2.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_3" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_3.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_4" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_4.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_5" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_5.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_6" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_6.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_7" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_7.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_8" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_8.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_9" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_9.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_10" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_10.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_11" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_11.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_12" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_12.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_13" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_13.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_14" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_14.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_15" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_15.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_16" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_16.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_17" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_17.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_18" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_18.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_19" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_19.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_20" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_20.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_21" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_21.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_22" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_22.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_23" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_23.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_24" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_24.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_25" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_25.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_26" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_26.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_27" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_27.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_28" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_28.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_29" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_29.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_30" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_30.obj" scale="0.4 0.4 0.4" />
+    <mesh name="philips_sonicare_box_collision_31" file="../../Philips_Sonicare_Tooth_Brush_2_count/model_collision_31.obj" scale="0.4 0.4 0.4" />
+    <texture type="2d" name="grandfather_doll_texture" file="../GRANDFATHER_DOLL/texture.png" />
+    <material name="grandfather_doll_material_0" texture="grandfather_doll_texture" specular="0.5" shininess="0.5" />
+    <mesh name="grandfather_doll_model" file="../../GRANDFATHER_DOLL/model.obj" />
+    <mesh name="grandfather_doll_collision_0" file="../../GRANDFATHER_DOLL/model_collision_0.obj" />
+    <mesh name="grandfather_doll_collision_1" file="../../GRANDFATHER_DOLL/model_collision_1.obj" />
+    <mesh name="grandfather_doll_collision_2" file="../../GRANDFATHER_DOLL/model_collision_2.obj" />
+    <mesh name="grandfather_doll_collision_3" file="../../GRANDFATHER_DOLL/model_collision_3.obj" />
+    <mesh name="grandfather_doll_collision_4" file="../../GRANDFATHER_DOLL/model_collision_4.obj" />
+    <mesh name="grandfather_doll_collision_5" file="../../GRANDFATHER_DOLL/model_collision_5.obj" />
+    <mesh name="grandfather_doll_collision_6" file="../../GRANDFATHER_DOLL/model_collision_6.obj" />
+    <mesh name="grandfather_doll_collision_7" file="../../GRANDFATHER_DOLL/model_collision_7.obj" />
+    <mesh name="grandfather_doll_collision_8" file="../../GRANDFATHER_DOLL/model_collision_8.obj" />
+    <mesh name="grandfather_doll_collision_9" file="../../GRANDFATHER_DOLL/model_collision_9.obj" />
+    <mesh name="grandfather_doll_collision_10" file="../../GRANDFATHER_DOLL/model_collision_10.obj" />
+    <mesh name="grandfather_doll_collision_11" file="../../GRANDFATHER_DOLL/model_collision_11.obj" />
+    <mesh name="grandfather_doll_collision_12" file="../../GRANDFATHER_DOLL/model_collision_12.obj" />
+    <mesh name="grandfather_doll_collision_13" file="../../GRANDFATHER_DOLL/model_collision_13.obj" />
+    <mesh name="grandfather_doll_collision_14" file="../../GRANDFATHER_DOLL/model_collision_14.obj" />
+    <mesh name="grandfather_doll_collision_15" file="../../GRANDFATHER_DOLL/model_collision_15.obj" />
+    <mesh name="grandfather_doll_collision_16" file="../../GRANDFATHER_DOLL/model_collision_16.obj" />
+    <mesh name="grandfather_doll_collision_17" file="../../GRANDFATHER_DOLL/model_collision_17.obj" />
+    <mesh name="grandfather_doll_collision_18" file="../../GRANDFATHER_DOLL/model_collision_18.obj" />
+    <mesh name="grandfather_doll_collision_19" file="../../GRANDFATHER_DOLL/model_collision_19.obj" />
+    <mesh name="grandfather_doll_collision_20" file="../../GRANDFATHER_DOLL/model_collision_20.obj" />
+    <mesh name="grandfather_doll_collision_21" file="../../GRANDFATHER_DOLL/model_collision_21.obj" />
+    <mesh name="grandfather_doll_collision_22" file="../../GRANDFATHER_DOLL/model_collision_22.obj" />
+    <mesh name="grandfather_doll_collision_23" file="../../GRANDFATHER_DOLL/model_collision_23.obj" />
+    <mesh name="grandfather_doll_collision_24" file="../../GRANDFATHER_DOLL/model_collision_24.obj" />
+    <mesh name="grandfather_doll_collision_25" file="../../GRANDFATHER_DOLL/model_collision_25.obj" />
+    <mesh name="grandfather_doll_collision_26" file="../../GRANDFATHER_DOLL/model_collision_26.obj" />
+    <mesh name="grandfather_doll_collision_27" file="../../GRANDFATHER_DOLL/model_collision_27.obj" />
+    <mesh name="grandfather_doll_collision_28" file="../../GRANDFATHER_DOLL/model_collision_28.obj" />
+    <mesh name="grandfather_doll_collision_29" file="../../GRANDFATHER_DOLL/model_collision_29.obj" />
+    <mesh name="grandfather_doll_collision_30" file="../../GRANDFATHER_DOLL/model_collision_30.obj" />
+    <mesh name="grandfather_doll_collision_31" file="../../GRANDFATHER_DOLL/model_collision_31.obj" />
+    <texture type="2d" name="granimals_wagon_texture" file="../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/texture.png" />
+    <material name="granimals_wagon_material_0" texture="granimals_wagon_texture" specular="0.5" shininess="0.5" />
+    <mesh name="granimals_wagon_model" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model.obj" />
+    <mesh name="granimals_wagon_collision_0" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_0.obj" />
+    <mesh name="granimals_wagon_collision_1" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_1.obj" />
+    <mesh name="granimals_wagon_collision_2" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_2.obj" />
+    <mesh name="granimals_wagon_collision_3" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_3.obj" />
+    <mesh name="granimals_wagon_collision_4" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_4.obj" />
+    <mesh name="granimals_wagon_collision_5" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_5.obj" />
+    <mesh name="granimals_wagon_collision_6" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_6.obj" />
+    <mesh name="granimals_wagon_collision_7" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_7.obj" />
+    <mesh name="granimals_wagon_collision_8" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_8.obj" />
+    <mesh name="granimals_wagon_collision_9" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_9.obj" />
+    <mesh name="granimals_wagon_collision_10" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_10.obj" />
+    <mesh name="granimals_wagon_collision_11" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_11.obj" />
+    <mesh name="granimals_wagon_collision_12" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_12.obj" />
+    <mesh name="granimals_wagon_collision_13" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_13.obj" />
+    <mesh name="granimals_wagon_collision_14" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_14.obj" />
+    <mesh name="granimals_wagon_collision_15" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_15.obj" />
+    <mesh name="granimals_wagon_collision_16" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_16.obj" />
+    <mesh name="granimals_wagon_collision_17" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_17.obj" />
+    <mesh name="granimals_wagon_collision_18" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_18.obj" />
+    <mesh name="granimals_wagon_collision_19" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_19.obj" />
+    <mesh name="granimals_wagon_collision_20" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_20.obj" />
+    <mesh name="granimals_wagon_collision_21" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_21.obj" />
+    <mesh name="granimals_wagon_collision_22" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_22.obj" />
+    <mesh name="granimals_wagon_collision_23" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_23.obj" />
+    <mesh name="granimals_wagon_collision_24" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_24.obj" />
+    <mesh name="granimals_wagon_collision_25" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_25.obj" />
+    <mesh name="granimals_wagon_collision_26" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_26.obj" />
+    <mesh name="granimals_wagon_collision_27" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_27.obj" />
+    <mesh name="granimals_wagon_collision_28" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_28.obj" />
+    <mesh name="granimals_wagon_collision_29" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_29.obj" />
+    <mesh name="granimals_wagon_collision_30" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_30.obj" />
+    <mesh name="granimals_wagon_collision_31" file="../../Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI/model_collision_31.obj" />
+    <texture type="2d" name="stacking_bear_texture" file="../STACKING_BEAR/texture.png" />
+    <material name="stacking_bear_material_0" texture="stacking_bear_texture" specular="0.5" shininess="0.5" />
+    <mesh name="stacking_bear_model" file="../../STACKING_BEAR/model.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_0" file="../../STACKING_BEAR/model_collision_0.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_1" file="../../STACKING_BEAR/model_collision_1.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_2" file="../../STACKING_BEAR/model_collision_2.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_3" file="../../STACKING_BEAR/model_collision_3.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_4" file="../../STACKING_BEAR/model_collision_4.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_5" file="../../STACKING_BEAR/model_collision_5.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_6" file="../../STACKING_BEAR/model_collision_6.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_7" file="../../STACKING_BEAR/model_collision_7.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_8" file="../../STACKING_BEAR/model_collision_8.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_9" file="../../STACKING_BEAR/model_collision_9.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_10" file="../../STACKING_BEAR/model_collision_10.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_11" file="../../STACKING_BEAR/model_collision_11.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_12" file="../../STACKING_BEAR/model_collision_12.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_13" file="../../STACKING_BEAR/model_collision_13.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_14" file="../../STACKING_BEAR/model_collision_14.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_15" file="../../STACKING_BEAR/model_collision_15.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_16" file="../../STACKING_BEAR/model_collision_16.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_17" file="../../STACKING_BEAR/model_collision_17.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_18" file="../../STACKING_BEAR/model_collision_18.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_19" file="../../STACKING_BEAR/model_collision_19.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_20" file="../../STACKING_BEAR/model_collision_20.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_21" file="../../STACKING_BEAR/model_collision_21.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_22" file="../../STACKING_BEAR/model_collision_22.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_23" file="../../STACKING_BEAR/model_collision_23.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_24" file="../../STACKING_BEAR/model_collision_24.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_25" file="../../STACKING_BEAR/model_collision_25.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_26" file="../../STACKING_BEAR/model_collision_26.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_27" file="../../STACKING_BEAR/model_collision_27.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_28" file="../../STACKING_BEAR/model_collision_28.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_29" file="../../STACKING_BEAR/model_collision_29.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_30" file="../../STACKING_BEAR/model_collision_30.obj" scale="0.7 0.7 0.7" />
+    <mesh name="stacking_bear_collision_31" file="../../STACKING_BEAR/model_collision_31.obj" scale="0.7 0.7 0.7" />
+    <texture type="2d" name="talking_thomas_texture" file="../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/texture.png" />
+    <material name="talking_thomas_material_0" texture="talking_thomas_texture" specular="0.5" shininess="0.5" />
+    <mesh name="talking_thomas_model" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model.obj" />
+    <mesh name="talking_thomas_collision_0" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_0.obj" />
+    <mesh name="talking_thomas_collision_1" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_1.obj" />
+    <mesh name="talking_thomas_collision_2" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_2.obj" />
+    <mesh name="talking_thomas_collision_3" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_3.obj" />
+    <mesh name="talking_thomas_collision_4" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_4.obj" />
+    <mesh name="talking_thomas_collision_5" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_5.obj" />
+    <mesh name="talking_thomas_collision_6" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_6.obj" />
+    <mesh name="talking_thomas_collision_7" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_7.obj" />
+    <mesh name="talking_thomas_collision_8" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_8.obj" />
+    <mesh name="talking_thomas_collision_9" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_9.obj" />
+    <mesh name="talking_thomas_collision_10" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_10.obj" />
+    <mesh name="talking_thomas_collision_11" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_11.obj" />
+    <mesh name="talking_thomas_collision_12" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_12.obj" />
+    <mesh name="talking_thomas_collision_13" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_13.obj" />
+    <mesh name="talking_thomas_collision_14" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_14.obj" />
+    <mesh name="talking_thomas_collision_15" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_15.obj" />
+    <mesh name="talking_thomas_collision_16" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_16.obj" />
+    <mesh name="talking_thomas_collision_17" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_17.obj" />
+    <mesh name="talking_thomas_collision_18" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_18.obj" />
+    <mesh name="talking_thomas_collision_19" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_19.obj" />
+    <mesh name="talking_thomas_collision_20" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_20.obj" />
+    <mesh name="talking_thomas_collision_21" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_21.obj" />
+    <mesh name="talking_thomas_collision_22" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_22.obj" />
+    <mesh name="talking_thomas_collision_23" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_23.obj" />
+    <mesh name="talking_thomas_collision_24" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_24.obj" />
+    <mesh name="talking_thomas_collision_25" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_25.obj" />
+    <mesh name="talking_thomas_collision_26" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_26.obj" />
+    <mesh name="talking_thomas_collision_27" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_27.obj" />
+    <mesh name="talking_thomas_collision_28" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_28.obj" />
+    <mesh name="talking_thomas_collision_29" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_29.obj" />
+    <mesh name="talking_thomas_collision_30" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_30.obj" />
+    <mesh name="talking_thomas_collision_31" file="../../Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj/model_collision_31.obj" />
+  </asset>
+  <worldbody>
+    <light name="left_table_key_light" pos="-0.6 0.3 2.0" dir="0.3 0.15 -1" directional="true" diffuse="0.8 0.8 0.75" />
+    <light name="left_table_fill_light" pos="0.8 1.1 1.4" dir="-0.4 -0.35 -1" directional="true" diffuse="0.25 0.28 0.32" />
+    <geom name="floor_left_table" size="0 0 0.05" type="plane" material="groundplane_left_table" />
+    <camera name="left_table_overview" pos="-0.95 1.12 0.92" xyaxes="-0.839 -0.544 0 0.303 -0.468 0.830" fovy="54" />
+    <camera name="left_arm_table_front" pos="-0.08 1.28 0.74" xyaxes="-1 0 0 0 0.43 0.903" fovy="60" />
+    <camera name="object_table_front_camera" pos="-0.06 0.10 0.68" xyaxes="1 0 0 0 0.371391 0.928477" fovy="70" />
+    <camera name="object_table_back_camera" pos="-0.06 0.78 0.68" xyaxes="-1 0 0 0 -0.301131 0.953583" fovy="70" />
+    <camera name="object_table_left_camera" pos="-0.36 0.34 0.68" xyaxes="-0.039968 -0.999201 0 0.432104 -0.017284 0.901658" fovy="70" />
+    <camera name="object_table_right_camera" pos="0.28 0.41 0.68" xyaxes="-0.029399 0.999568 0 -0.332548 -0.009781 0.943035" fovy="70" />
+    <geom name="robot_base_pedestal" type="box" pos="0 0 0.125" size="0.18 0.18 0.125" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="left_table_top_collision" type="box" pos="0.08 0.45 0.475" size="0.32 0.28 0.025" material="left_table_top" friction="1.2 0.02 0.001" />
+    <geom name="left_table_leg_1" type="box" pos="-0.19 0.21 0.235" size="0.03 0.03 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="left_table_leg_2" type="box" pos="0.35 0.21 0.235" size="0.03 0.03 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="left_table_leg_3" type="box" pos="-0.19 0.69 0.235" size="0.03 0.03 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="left_table_leg_4" type="box" pos="0.35 0.69 0.235" size="0.03 0.03 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="target_table_top_collision" type="box" pos="-0.62 0.00 0.475" size="0.26 0.30 0.025" material="left_table_top" friction="1.2 0.02 0.001" />
+    <geom name="target_table_leg_1" type="box" pos="-0.83 -0.25 0.235" size="0.025 0.025 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="target_table_leg_2" type="box" pos="-0.41 -0.25 0.235" size="0.025 0.025 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="target_table_leg_3" type="box" pos="-0.83 0.25 0.235" size="0.025 0.025 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="target_table_leg_4" type="box" pos="-0.41 0.25 0.235" size="0.025 0.025 0.235" material="left_table_edge" friction="1.0 0.01 0.001" />
+    <geom name="class_zone_red" type="box" pos="-0.50 -0.19 0.503" size="0.13 0.09 0.003" material="zone_red" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_red_front_border" type="box" pos="-0.50 -0.284 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_red_back_border" type="box" pos="-0.50 -0.096 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_red_left_border" type="box" pos="-0.634 -0.19 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_red_right_border" type="box" pos="-0.366 -0.19 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <site name="class_zone_red_center" pos="-0.50 -0.19 0.515" size="0.01" rgba="1 1 1 0.35" type="sphere" group="4" />
+    <geom name="class_zone_yellow" type="box" pos="-0.50 0.00 0.503" size="0.13 0.09 0.003" material="zone_yellow" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_yellow_front_border" type="box" pos="-0.50 -0.094 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_yellow_back_border" type="box" pos="-0.50 0.094 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_yellow_left_border" type="box" pos="-0.634 0.00 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_yellow_right_border" type="box" pos="-0.366 0.00 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <site name="class_zone_yellow_center" pos="-0.50 0.00 0.515" size="0.01" rgba="1 1 1 0.35" type="sphere" group="4" />
+    <geom name="class_zone_blue" type="box" pos="-0.50 0.19 0.503" size="0.13 0.09 0.003" material="zone_blue" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_blue_front_border" type="box" pos="-0.50 0.096 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_blue_back_border" type="box" pos="-0.50 0.284 0.507" size="0.134 0.004 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_blue_left_border" type="box" pos="-0.634 0.19 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <geom name="class_zone_blue_right_border" type="box" pos="-0.366 0.19 0.507" size="0.004 0.094 0.004" material="zone_border" contype="0" conaffinity="0" group="2" />
+    <site name="class_zone_blue_center" pos="-0.50 0.19 0.515" size="0.01" rgba="1 1 1 0.35" type="sphere" group="4" />
+    <site name="object_table_center" pos="0.08 0.49 0.515" size="0.012" rgba="1 1 1 0.15" type="sphere" group="4" />
+    <body name="cole_hardware_mug" pos="-0.17033187 0.24287539 0.50001000" quat="0.81915204 0 0 -0.57357644">
+      <freejoint name="cole_hardware_mug_freejoint" />
+      <inertial pos="0 0 0" quat="1 0 0 0" mass="0.0675" diaginertia="0.000101545 9.79861e-05 6.99977e-05" />
+      <site name="cole_hardware_mug_grasp_site" pos="0 0 0" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="cole_hardware_mug_visual" material="cole_hardware_mug_material_0" mesh="cole_hardware_mug_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="cole_hardware_mug_collision_0" type="mesh" mesh="cole_hardware_mug_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_1" type="mesh" mesh="cole_hardware_mug_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_2" type="mesh" mesh="cole_hardware_mug_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_3" type="mesh" mesh="cole_hardware_mug_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_4" type="mesh" mesh="cole_hardware_mug_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_5" type="mesh" mesh="cole_hardware_mug_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_6" type="mesh" mesh="cole_hardware_mug_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_7" type="mesh" mesh="cole_hardware_mug_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_8" type="mesh" mesh="cole_hardware_mug_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_9" type="mesh" mesh="cole_hardware_mug_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_10" type="mesh" mesh="cole_hardware_mug_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_11" type="mesh" mesh="cole_hardware_mug_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_12" type="mesh" mesh="cole_hardware_mug_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_13" type="mesh" mesh="cole_hardware_mug_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_14" type="mesh" mesh="cole_hardware_mug_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_15" type="mesh" mesh="cole_hardware_mug_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_16" type="mesh" mesh="cole_hardware_mug_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_17" type="mesh" mesh="cole_hardware_mug_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_18" type="mesh" mesh="cole_hardware_mug_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_19" type="mesh" mesh="cole_hardware_mug_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_20" type="mesh" mesh="cole_hardware_mug_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_21" type="mesh" mesh="cole_hardware_mug_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_22" type="mesh" mesh="cole_hardware_mug_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_23" type="mesh" mesh="cole_hardware_mug_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_24" type="mesh" mesh="cole_hardware_mug_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_25" type="mesh" mesh="cole_hardware_mug_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_26" type="mesh" mesh="cole_hardware_mug_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_27" type="mesh" mesh="cole_hardware_mug_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_28" type="mesh" mesh="cole_hardware_mug_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_29" type="mesh" mesh="cole_hardware_mug_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_30" type="mesh" mesh="cole_hardware_mug_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="cole_hardware_mug_collision_31" type="mesh" mesh="cole_hardware_mug_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="ramekin_deep_colors" pos="-0.07287016 0.27220702 0.50003000" quat="0.81915204 0 0 0.57357644">
+      <freejoint name="ramekin_deep_colors_freejoint" />
+      <inertial pos="0 0 0" quat="1 0 0 0" mass="0.0675" diaginertia="0.000101545 9.79861e-05 6.99977e-05" />
+      <site name="ramekin_deep_colors_grasp_site" pos="0 0 0" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="ramekin_deep_colors_visual" material="ramekin_deep_colors_material_0" mesh="ramekin_deep_colors_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="ramekin_deep_colors_collision_0" type="mesh" mesh="ramekin_deep_colors_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_1" type="mesh" mesh="ramekin_deep_colors_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_2" type="mesh" mesh="ramekin_deep_colors_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_3" type="mesh" mesh="ramekin_deep_colors_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_4" type="mesh" mesh="ramekin_deep_colors_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_5" type="mesh" mesh="ramekin_deep_colors_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_6" type="mesh" mesh="ramekin_deep_colors_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_7" type="mesh" mesh="ramekin_deep_colors_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_8" type="mesh" mesh="ramekin_deep_colors_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_9" type="mesh" mesh="ramekin_deep_colors_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_10" type="mesh" mesh="ramekin_deep_colors_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_11" type="mesh" mesh="ramekin_deep_colors_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_12" type="mesh" mesh="ramekin_deep_colors_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_13" type="mesh" mesh="ramekin_deep_colors_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_14" type="mesh" mesh="ramekin_deep_colors_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_15" type="mesh" mesh="ramekin_deep_colors_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_16" type="mesh" mesh="ramekin_deep_colors_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_17" type="mesh" mesh="ramekin_deep_colors_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_18" type="mesh" mesh="ramekin_deep_colors_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_19" type="mesh" mesh="ramekin_deep_colors_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_20" type="mesh" mesh="ramekin_deep_colors_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_21" type="mesh" mesh="ramekin_deep_colors_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_22" type="mesh" mesh="ramekin_deep_colors_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_23" type="mesh" mesh="ramekin_deep_colors_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_24" type="mesh" mesh="ramekin_deep_colors_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_25" type="mesh" mesh="ramekin_deep_colors_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_26" type="mesh" mesh="ramekin_deep_colors_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_27" type="mesh" mesh="ramekin_deep_colors_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_28" type="mesh" mesh="ramekin_deep_colors_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_29" type="mesh" mesh="ramekin_deep_colors_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_30" type="mesh" mesh="ramekin_deep_colors_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="ramekin_deep_colors_collision_31" type="mesh" mesh="ramekin_deep_colors_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="dino_5" pos="-0.07921870 0.43798473 0.50002000" quat="0.30070580 0 0 0.95371695">
+      <freejoint name="dino_5_freejoint" />
+      <inertial pos="0 0 0.056" quat="1 0 0 0" mass="0.08" diaginertia="0.00018 0.00016 0.00008" />
+      <site name="dino_5_grasp_site" pos="0 0 0.06" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="dino_5_visual" material="dino_5_material_0" mesh="dino_5_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="dino_5_collision_0" type="mesh" mesh="dino_5_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_1" type="mesh" mesh="dino_5_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_2" type="mesh" mesh="dino_5_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_3" type="mesh" mesh="dino_5_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_4" type="mesh" mesh="dino_5_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_5" type="mesh" mesh="dino_5_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_6" type="mesh" mesh="dino_5_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_7" type="mesh" mesh="dino_5_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_8" type="mesh" mesh="dino_5_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_9" type="mesh" mesh="dino_5_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_10" type="mesh" mesh="dino_5_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_11" type="mesh" mesh="dino_5_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_12" type="mesh" mesh="dino_5_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_13" type="mesh" mesh="dino_5_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_14" type="mesh" mesh="dino_5_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_15" type="mesh" mesh="dino_5_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_16" type="mesh" mesh="dino_5_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_17" type="mesh" mesh="dino_5_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_18" type="mesh" mesh="dino_5_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_19" type="mesh" mesh="dino_5_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_20" type="mesh" mesh="dino_5_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_21" type="mesh" mesh="dino_5_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_22" type="mesh" mesh="dino_5_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_23" type="mesh" mesh="dino_5_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_24" type="mesh" mesh="dino_5_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_25" type="mesh" mesh="dino_5_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_26" type="mesh" mesh="dino_5_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_27" type="mesh" mesh="dino_5_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_28" type="mesh" mesh="dino_5_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_29" type="mesh" mesh="dino_5_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_30" type="mesh" mesh="dino_5_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="dino_5_collision_31" type="mesh" mesh="dino_5_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="philips_sonicare_box" pos="-0.22499980 0.35491112 0.50000000" quat="0.97629601 0 0 0.21643961">
+      <freejoint name="philips_sonicare_box_freejoint" />
+      <inertial pos="0 0 0" quat="1 0 0 0" mass="0.0275" diaginertia="5.05291e-05 3.90983e-05 2.33233e-05" />
+      <site name="philips_sonicare_box_grasp_site" pos="0 0 0" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="philips_sonicare_box_visual" material="philips_sonicare_box_material_0" mesh="philips_sonicare_box_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="philips_sonicare_box_collision_0" type="mesh" mesh="philips_sonicare_box_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_1" type="mesh" mesh="philips_sonicare_box_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_2" type="mesh" mesh="philips_sonicare_box_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_3" type="mesh" mesh="philips_sonicare_box_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_4" type="mesh" mesh="philips_sonicare_box_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_5" type="mesh" mesh="philips_sonicare_box_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_6" type="mesh" mesh="philips_sonicare_box_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_7" type="mesh" mesh="philips_sonicare_box_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_8" type="mesh" mesh="philips_sonicare_box_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_9" type="mesh" mesh="philips_sonicare_box_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_10" type="mesh" mesh="philips_sonicare_box_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_11" type="mesh" mesh="philips_sonicare_box_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_12" type="mesh" mesh="philips_sonicare_box_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_13" type="mesh" mesh="philips_sonicare_box_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_14" type="mesh" mesh="philips_sonicare_box_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_15" type="mesh" mesh="philips_sonicare_box_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_16" type="mesh" mesh="philips_sonicare_box_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_17" type="mesh" mesh="philips_sonicare_box_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_18" type="mesh" mesh="philips_sonicare_box_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_19" type="mesh" mesh="philips_sonicare_box_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_20" type="mesh" mesh="philips_sonicare_box_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_21" type="mesh" mesh="philips_sonicare_box_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_22" type="mesh" mesh="philips_sonicare_box_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_23" type="mesh" mesh="philips_sonicare_box_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_24" type="mesh" mesh="philips_sonicare_box_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_25" type="mesh" mesh="philips_sonicare_box_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_26" type="mesh" mesh="philips_sonicare_box_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_27" type="mesh" mesh="philips_sonicare_box_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_28" type="mesh" mesh="philips_sonicare_box_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_29" type="mesh" mesh="philips_sonicare_box_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_30" type="mesh" mesh="philips_sonicare_box_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="philips_sonicare_box_collision_31" type="mesh" mesh="philips_sonicare_box_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="grandfather_doll" pos="0.05557679 0.41254447 0.50000000" quat="0.98480775 0 0 -0.17364818">
+      <freejoint name="grandfather_doll_freejoint" />
+      <inertial pos="0 0 0.065" quat="1 0 0 0" mass="0.06" diaginertia="0.00011 0.00010 0.00004" />
+      <site name="grandfather_doll_grasp_site" pos="0 0 0.07" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="grandfather_doll_visual" material="grandfather_doll_material_0" mesh="grandfather_doll_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="grandfather_doll_collision_0" type="mesh" mesh="grandfather_doll_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_1" type="mesh" mesh="grandfather_doll_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_2" type="mesh" mesh="grandfather_doll_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_3" type="mesh" mesh="grandfather_doll_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_4" type="mesh" mesh="grandfather_doll_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_5" type="mesh" mesh="grandfather_doll_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_6" type="mesh" mesh="grandfather_doll_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_7" type="mesh" mesh="grandfather_doll_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_8" type="mesh" mesh="grandfather_doll_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_9" type="mesh" mesh="grandfather_doll_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_10" type="mesh" mesh="grandfather_doll_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_11" type="mesh" mesh="grandfather_doll_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_12" type="mesh" mesh="grandfather_doll_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_13" type="mesh" mesh="grandfather_doll_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_14" type="mesh" mesh="grandfather_doll_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_15" type="mesh" mesh="grandfather_doll_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_16" type="mesh" mesh="grandfather_doll_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_17" type="mesh" mesh="grandfather_doll_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_18" type="mesh" mesh="grandfather_doll_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_19" type="mesh" mesh="grandfather_doll_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_20" type="mesh" mesh="grandfather_doll_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_21" type="mesh" mesh="grandfather_doll_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_22" type="mesh" mesh="grandfather_doll_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_23" type="mesh" mesh="grandfather_doll_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_24" type="mesh" mesh="grandfather_doll_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_25" type="mesh" mesh="grandfather_doll_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_26" type="mesh" mesh="grandfather_doll_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_27" type="mesh" mesh="grandfather_doll_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_28" type="mesh" mesh="grandfather_doll_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_29" type="mesh" mesh="grandfather_doll_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_30" type="mesh" mesh="grandfather_doll_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="grandfather_doll_collision_31" type="mesh" mesh="grandfather_doll_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="granimals_wagon" pos="-0.00525974 0.35321281 0.50002000" quat="1.00000000 0 0 0.00000000">
+      <freejoint name="granimals_wagon_freejoint" />
+      <inertial pos="0 0 0.025" quat="1 0 0 0" mass="0.09" diaginertia="0.00012 0.00010 0.00007" />
+      <site name="granimals_wagon_grasp_site" pos="0 0 0.035" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="granimals_wagon_visual" material="granimals_wagon_material_0" mesh="granimals_wagon_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="granimals_wagon_collision_0" type="mesh" mesh="granimals_wagon_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_1" type="mesh" mesh="granimals_wagon_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_2" type="mesh" mesh="granimals_wagon_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_3" type="mesh" mesh="granimals_wagon_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_4" type="mesh" mesh="granimals_wagon_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_5" type="mesh" mesh="granimals_wagon_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_6" type="mesh" mesh="granimals_wagon_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_7" type="mesh" mesh="granimals_wagon_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_8" type="mesh" mesh="granimals_wagon_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_9" type="mesh" mesh="granimals_wagon_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_10" type="mesh" mesh="granimals_wagon_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_11" type="mesh" mesh="granimals_wagon_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_12" type="mesh" mesh="granimals_wagon_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_13" type="mesh" mesh="granimals_wagon_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_14" type="mesh" mesh="granimals_wagon_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_15" type="mesh" mesh="granimals_wagon_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_16" type="mesh" mesh="granimals_wagon_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_17" type="mesh" mesh="granimals_wagon_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_18" type="mesh" mesh="granimals_wagon_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_19" type="mesh" mesh="granimals_wagon_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_20" type="mesh" mesh="granimals_wagon_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_21" type="mesh" mesh="granimals_wagon_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_22" type="mesh" mesh="granimals_wagon_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_23" type="mesh" mesh="granimals_wagon_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_24" type="mesh" mesh="granimals_wagon_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_25" type="mesh" mesh="granimals_wagon_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_26" type="mesh" mesh="granimals_wagon_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_27" type="mesh" mesh="granimals_wagon_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_28" type="mesh" mesh="granimals_wagon_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_29" type="mesh" mesh="granimals_wagon_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_30" type="mesh" mesh="granimals_wagon_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="granimals_wagon_collision_31" type="mesh" mesh="granimals_wagon_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="stacking_bear" pos="-0.16091875 0.45675652 0.49998000" quat="0.90630779 0 0 -0.42261826">
+      <freejoint name="stacking_bear_freejoint" />
+      <inertial pos="0 0 0.089" quat="1 0 0 0" mass="0.07" diaginertia="0.00014 0.00013 0.00008" />
+      <site name="stacking_bear_grasp_site" pos="0 0 0.09" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="stacking_bear_visual" material="stacking_bear_material_0" mesh="stacking_bear_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="stacking_bear_collision_0" type="mesh" mesh="stacking_bear_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_1" type="mesh" mesh="stacking_bear_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_2" type="mesh" mesh="stacking_bear_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_3" type="mesh" mesh="stacking_bear_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_4" type="mesh" mesh="stacking_bear_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_5" type="mesh" mesh="stacking_bear_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_6" type="mesh" mesh="stacking_bear_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_7" type="mesh" mesh="stacking_bear_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_8" type="mesh" mesh="stacking_bear_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_9" type="mesh" mesh="stacking_bear_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_10" type="mesh" mesh="stacking_bear_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_11" type="mesh" mesh="stacking_bear_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_12" type="mesh" mesh="stacking_bear_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_13" type="mesh" mesh="stacking_bear_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_14" type="mesh" mesh="stacking_bear_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_15" type="mesh" mesh="stacking_bear_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_16" type="mesh" mesh="stacking_bear_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_17" type="mesh" mesh="stacking_bear_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_18" type="mesh" mesh="stacking_bear_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_19" type="mesh" mesh="stacking_bear_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_20" type="mesh" mesh="stacking_bear_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_21" type="mesh" mesh="stacking_bear_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_22" type="mesh" mesh="stacking_bear_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_23" type="mesh" mesh="stacking_bear_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_24" type="mesh" mesh="stacking_bear_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_25" type="mesh" mesh="stacking_bear_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_26" type="mesh" mesh="stacking_bear_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_27" type="mesh" mesh="stacking_bear_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_28" type="mesh" mesh="stacking_bear_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_29" type="mesh" mesh="stacking_bear_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_30" type="mesh" mesh="stacking_bear_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="stacking_bear_collision_31" type="mesh" mesh="stacking_bear_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="talking_thomas" pos="0.04963092 0.27836416 0.49999000" quat="0.86602540 0 0 0.50000000">
+      <freejoint name="talking_thomas_freejoint" />
+      <inertial pos="0 0 0.025" quat="1 0 0 0" mass="0.08" diaginertia="0.00009 0.00008 0.00004" />
+      <site name="talking_thomas_grasp_site" pos="0 0 0.03" size="0.008" rgba="1 1 0 0.45" group="4" />
+      <geom name="talking_thomas_visual" material="talking_thomas_material_0" mesh="talking_thomas_model" type="mesh" contype="0" conaffinity="0" group="2" />
+      <geom name="talking_thomas_collision_0" type="mesh" mesh="talking_thomas_collision_0" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_1" type="mesh" mesh="talking_thomas_collision_1" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_2" type="mesh" mesh="talking_thomas_collision_2" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_3" type="mesh" mesh="talking_thomas_collision_3" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_4" type="mesh" mesh="talking_thomas_collision_4" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_5" type="mesh" mesh="talking_thomas_collision_5" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_6" type="mesh" mesh="talking_thomas_collision_6" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_7" type="mesh" mesh="talking_thomas_collision_7" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_8" type="mesh" mesh="talking_thomas_collision_8" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_9" type="mesh" mesh="talking_thomas_collision_9" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_10" type="mesh" mesh="talking_thomas_collision_10" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_11" type="mesh" mesh="talking_thomas_collision_11" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_12" type="mesh" mesh="talking_thomas_collision_12" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_13" type="mesh" mesh="talking_thomas_collision_13" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_14" type="mesh" mesh="talking_thomas_collision_14" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_15" type="mesh" mesh="talking_thomas_collision_15" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_16" type="mesh" mesh="talking_thomas_collision_16" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_17" type="mesh" mesh="talking_thomas_collision_17" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_18" type="mesh" mesh="talking_thomas_collision_18" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_19" type="mesh" mesh="talking_thomas_collision_19" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_20" type="mesh" mesh="talking_thomas_collision_20" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_21" type="mesh" mesh="talking_thomas_collision_21" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_22" type="mesh" mesh="talking_thomas_collision_22" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_23" type="mesh" mesh="talking_thomas_collision_23" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_24" type="mesh" mesh="talking_thomas_collision_24" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_25" type="mesh" mesh="talking_thomas_collision_25" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_26" type="mesh" mesh="talking_thomas_collision_26" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_27" type="mesh" mesh="talking_thomas_collision_27" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_28" type="mesh" mesh="talking_thomas_collision_28" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_29" type="mesh" mesh="talking_thomas_collision_29" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_30" type="mesh" mesh="talking_thomas_collision_30" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+      <geom name="talking_thomas_collision_31" type="mesh" mesh="talking_thomas_collision_31" group="3" friction="1.1 0.02 0.001" condim="4" margin="0" />
+    </body>
+    <body name="all_tabletop_obstacle_envelopes" pos="0 0 0">
+      <body name="all_tabletop_obstacle_envelope_000" pos="-0.15384935 0.25315619 0.50776029">
+        <geom name="all_tabletop_obstacle_envelope_geom_000" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_001" pos="-0.16995902 0.22334670 0.51657051">
+        <geom name="all_tabletop_obstacle_envelope_geom_001" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_002" pos="-0.16632968 0.28147164 0.53236538">
+        <geom name="all_tabletop_obstacle_envelope_geom_002" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_003" pos="-0.17085353 0.23406738 0.50625324">
+        <geom name="all_tabletop_obstacle_envelope_geom_003" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_004" pos="-0.19444916 0.26145050 0.50810218">
+        <geom name="all_tabletop_obstacle_envelope_geom_004" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_005" pos="-0.15863258 0.21792296 0.54032528">
+        <geom name="all_tabletop_obstacle_envelope_geom_005" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_006" pos="-0.14827166 0.23836294 0.52914184">
+        <geom name="all_tabletop_obstacle_envelope_geom_006" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_007" pos="-0.17047311 0.25338671 0.50327033">
+        <geom name="all_tabletop_obstacle_envelope_geom_007" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_008" pos="-0.14797045 0.26342991 0.52706617">
+        <geom name="all_tabletop_obstacle_envelope_geom_008" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_009" pos="-0.18502486 0.27958745 0.52924395">
+        <geom name="all_tabletop_obstacle_envelope_geom_009" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_010" pos="-0.15452582 0.20950319 0.53216726">
+        <geom name="all_tabletop_obstacle_envelope_geom_010" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_011" pos="-0.19964178 0.26972517 0.53046501">
+        <geom name="all_tabletop_obstacle_envelope_geom_011" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_012" pos="-0.15817218 0.27446350 0.51478070">
+        <geom name="all_tabletop_obstacle_envelope_geom_012" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_013" pos="-0.19892293 0.24005008 0.51363724">
+        <geom name="all_tabletop_obstacle_envelope_geom_013" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_014" pos="-0.18748783 0.22440301 0.53041917">
+        <geom name="all_tabletop_obstacle_envelope_geom_014" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_015" pos="-0.20360076 0.24357975 0.53435034">
+        <geom name="all_tabletop_obstacle_envelope_geom_015" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_016" pos="-0.17728496 0.26786125 0.50406933">
+        <geom name="all_tabletop_obstacle_envelope_geom_016" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_017" pos="-0.17520694 0.22099699 0.53477436">
+        <geom name="all_tabletop_obstacle_envelope_geom_017" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_018" pos="-0.18663596 0.22728148 0.51146901">
+        <geom name="all_tabletop_obstacle_envelope_geom_018" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_019" pos="-0.15766123 0.22872211 0.51375759">
+        <geom name="all_tabletop_obstacle_envelope_geom_019" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_020" pos="-0.16370271 0.22307572 0.53364533">
+        <geom name="all_tabletop_obstacle_envelope_geom_020" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_021" pos="-0.18989441 0.24382259 0.50439227">
+        <geom name="all_tabletop_obstacle_envelope_geom_021" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_022" pos="-0.20462269 0.25727010 0.52994734">
+        <geom name="all_tabletop_obstacle_envelope_geom_022" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_023" pos="-0.14459175 0.25183231 0.52872765">
+        <geom name="all_tabletop_obstacle_envelope_geom_023" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_024" pos="-0.14606211 0.25639680 0.54744655">
+        <geom name="all_tabletop_obstacle_envelope_geom_024" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_025" pos="-0.15396678 0.27475408 0.53370881">
+        <geom name="all_tabletop_obstacle_envelope_geom_025" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_026" pos="-0.15883633 0.21873356 0.51734746">
+        <geom name="all_tabletop_obstacle_envelope_geom_026" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_027" pos="-0.19729216 0.23090057 0.53413135">
+        <geom name="all_tabletop_obstacle_envelope_geom_027" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_028" pos="-0.17043494 0.27894208 0.51210207">
+        <geom name="all_tabletop_obstacle_envelope_geom_028" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_029" pos="-0.18178175 0.27708626 0.50930637">
+        <geom name="all_tabletop_obstacle_envelope_geom_029" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_030" pos="-0.15535943 0.22749801 0.53453773">
+        <geom name="all_tabletop_obstacle_envelope_geom_030" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_031" pos="-0.15917061 0.27888238 0.54689866">
+        <geom name="all_tabletop_obstacle_envelope_geom_031" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_032" pos="-0.07591651 0.24981476 0.50450909">
+        <geom name="all_tabletop_obstacle_envelope_geom_032" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_033" pos="-0.05306793 0.25257125 0.51609093">
+        <geom name="all_tabletop_obstacle_envelope_geom_033" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_034" pos="-0.08995268 0.29519412 0.51691121">
+        <geom name="all_tabletop_obstacle_envelope_geom_034" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_035" pos="-0.06262143 0.29850245 0.51409250">
+        <geom name="all_tabletop_obstacle_envelope_geom_035" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_036" pos="-0.09972659 0.28195089 0.51760060">
+        <geom name="all_tabletop_obstacle_envelope_geom_036" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_037" pos="-0.09300556 0.28506559 0.50443840">
+        <geom name="all_tabletop_obstacle_envelope_geom_037" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_038" pos="-0.09880539 0.26743618 0.50755227">
+        <geom name="all_tabletop_obstacle_envelope_geom_038" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_039" pos="-0.07543623 0.29908648 0.51428741">
+        <geom name="all_tabletop_obstacle_envelope_geom_039" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_040" pos="-0.05334000 0.29278639 0.51639801">
+        <geom name="all_tabletop_obstacle_envelope_geom_040" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_041" pos="-0.05069192 0.26666632 0.50420219">
+        <geom name="all_tabletop_obstacle_envelope_geom_041" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_042" pos="-0.06492234 0.24456473 0.51828462">
+        <geom name="all_tabletop_obstacle_envelope_geom_042" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_043" pos="-0.04711184 0.28023052 0.50881344">
+        <geom name="all_tabletop_obstacle_envelope_geom_043" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_044" pos="-0.08709709 0.24619283 0.52748764">
+        <geom name="all_tabletop_obstacle_envelope_geom_044" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_045" pos="-0.10200413 0.26834565 0.52258384">
+        <geom name="all_tabletop_obstacle_envelope_geom_045" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_046" pos="-0.04504874 0.28187016 0.52432984">
+        <geom name="all_tabletop_obstacle_envelope_geom_046" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_047" pos="-0.07160579 0.28642038 0.50277299">
+        <geom name="all_tabletop_obstacle_envelope_geom_047" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_048" pos="-0.09362862 0.25253278 0.51640606">
+        <geom name="all_tabletop_obstacle_envelope_geom_048" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_049" pos="-0.07349572 0.25852376 0.50259119">
+        <geom name="all_tabletop_obstacle_envelope_geom_049" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_050" pos="-0.07363214 0.27165353 0.50338447">
+        <geom name="all_tabletop_obstacle_envelope_geom_050" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_051" pos="-0.08184857 0.24544193 0.51543075">
+        <geom name="all_tabletop_obstacle_envelope_geom_051" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_052" pos="-0.04363932 0.26514333 0.52740216">
+        <geom name="all_tabletop_obstacle_envelope_geom_052" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_053" pos="-0.09671262 0.26008365 0.51306862">
+        <geom name="all_tabletop_obstacle_envelope_geom_053" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_054" pos="-0.07317785 0.24320540 0.51718354">
+        <geom name="all_tabletop_obstacle_envelope_geom_054" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_055" pos="-0.04501541 0.26673463 0.51719409">
+        <geom name="all_tabletop_obstacle_envelope_geom_055" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_056" pos="-0.09346274 0.25722030 0.50434035">
+        <geom name="all_tabletop_obstacle_envelope_geom_056" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_057" pos="-0.09932083 0.25798622 0.52882320">
+        <geom name="all_tabletop_obstacle_envelope_geom_057" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_058" pos="-0.08539060 0.27910054 0.50287694">
+        <geom name="all_tabletop_obstacle_envelope_geom_058" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_059" pos="-0.06121456 0.24388646 0.52888709">
+        <geom name="all_tabletop_obstacle_envelope_geom_059" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_060" pos="-0.06492415 0.29221708 0.50316870">
+        <geom name="all_tabletop_obstacle_envelope_geom_060" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_061" pos="-0.06333464 0.30129626 0.52926910">
+        <geom name="all_tabletop_obstacle_envelope_geom_061" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_062" pos="-0.06014689 0.26823875 0.50267279">
+        <geom name="all_tabletop_obstacle_envelope_geom_062" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_063" pos="-0.05567095 0.28733480 0.50255805">
+        <geom name="all_tabletop_obstacle_envelope_geom_063" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_064" pos="-0.07950511 0.42661464 0.52761298">
+        <geom name="all_tabletop_obstacle_envelope_geom_064" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_065" pos="-0.10192085 0.44226268 0.53972208">
+        <geom name="all_tabletop_obstacle_envelope_geom_065" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_066" pos="-0.11675137 0.47599983 0.54219115">
+        <geom name="all_tabletop_obstacle_envelope_geom_066" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_067" pos="-0.09612212 0.44374228 0.52497369">
+        <geom name="all_tabletop_obstacle_envelope_geom_067" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_068" pos="-0.06633832 0.43678072 0.53254414">
+        <geom name="all_tabletop_obstacle_envelope_geom_068" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_069" pos="-0.10904156 0.46649846 0.54183495">
+        <geom name="all_tabletop_obstacle_envelope_geom_069" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_070" pos="-0.11740988 0.47188240 0.55345339">
+        <geom name="all_tabletop_obstacle_envelope_geom_070" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_071" pos="-0.08543210 0.43237203 0.54791111">
+        <geom name="all_tabletop_obstacle_envelope_geom_071" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_072" pos="-0.06509368 0.43168619 0.54725909">
+        <geom name="all_tabletop_obstacle_envelope_geom_072" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_073" pos="-0.11336119 0.45051661 0.54960632">
+        <geom name="all_tabletop_obstacle_envelope_geom_073" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_074" pos="-0.11790302 0.45721492 0.54315120">
+        <geom name="all_tabletop_obstacle_envelope_geom_074" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_075" pos="-0.07175744 0.42274758 0.53830749">
+        <geom name="all_tabletop_obstacle_envelope_geom_075" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_076" pos="-0.09992777 0.45500454 0.54281449">
+        <geom name="all_tabletop_obstacle_envelope_geom_076" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_077" pos="-0.03201099 0.42547923 0.52097195">
+        <geom name="all_tabletop_obstacle_envelope_geom_077" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_078" pos="-0.06198746 0.42819858 0.52604592">
+        <geom name="all_tabletop_obstacle_envelope_geom_078" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_079" pos="-0.07479841 0.43465352 0.53812009">
+        <geom name="all_tabletop_obstacle_envelope_geom_079" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_080" pos="-0.08112925 0.42636022 0.50388688">
+        <geom name="all_tabletop_obstacle_envelope_geom_080" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_081" pos="-0.10984340 0.47333479 0.55292434">
+        <geom name="all_tabletop_obstacle_envelope_geom_081" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_082" pos="-0.04687158 0.42726174 0.52987057">
+        <geom name="all_tabletop_obstacle_envelope_geom_082" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_083" pos="-0.05888491 0.42899925 0.50674891">
+        <geom name="all_tabletop_obstacle_envelope_geom_083" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_084" pos="-0.09502288 0.45623186 0.50381202">
+        <geom name="all_tabletop_obstacle_envelope_geom_084" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_085" pos="-0.05506572 0.43029603 0.53495604">
+        <geom name="all_tabletop_obstacle_envelope_geom_085" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_086" pos="-0.07140586 0.43294901 0.51969457">
+        <geom name="all_tabletop_obstacle_envelope_geom_086" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_087" pos="-0.11121431 0.46260366 0.53052652">
+        <geom name="all_tabletop_obstacle_envelope_geom_087" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_088" pos="-0.10223474 0.43189287 0.51254272">
+        <geom name="all_tabletop_obstacle_envelope_geom_088" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_089" pos="-0.09086096 0.45142701 0.51310730">
+        <geom name="all_tabletop_obstacle_envelope_geom_089" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_090" pos="-0.10474398 0.43124881 0.50304508">
+        <geom name="all_tabletop_obstacle_envelope_geom_090" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_091" pos="-0.08334845 0.44233465 0.54956716">
+        <geom name="all_tabletop_obstacle_envelope_geom_091" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_092" pos="-0.11053815 0.45594960 0.54180211">
+        <geom name="all_tabletop_obstacle_envelope_geom_092" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_093" pos="-0.09010971 0.44768637 0.54108459">
+        <geom name="all_tabletop_obstacle_envelope_geom_093" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_094" pos="-0.08661252 0.43841508 0.53872448">
+        <geom name="all_tabletop_obstacle_envelope_geom_094" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_095" pos="-0.06436040 0.42640224 0.53687704">
+        <geom name="all_tabletop_obstacle_envelope_geom_095" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_096" pos="-0.23613724 0.33869311 0.58481789">
+        <geom name="all_tabletop_obstacle_envelope_geom_096" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_097" pos="-0.20214038 0.35408452 0.51099831">
+        <geom name="all_tabletop_obstacle_envelope_geom_097" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_098" pos="-0.21803434 0.36390021 0.51340395">
+        <geom name="all_tabletop_obstacle_envelope_geom_098" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_099" pos="-0.19197258 0.35821208 0.58383626">
+        <geom name="all_tabletop_obstacle_envelope_geom_099" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_100" pos="-0.25882310 0.35632607 0.54929125">
+        <geom name="all_tabletop_obstacle_envelope_geom_100" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_101" pos="-0.20909530 0.36182094 0.56145889">
+        <geom name="all_tabletop_obstacle_envelope_geom_101" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_102" pos="-0.24412045 0.33550417 0.53225815">
+        <geom name="all_tabletop_obstacle_envelope_geom_102" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_103" pos="-0.24666922 0.34043559 0.55654186">
+        <geom name="all_tabletop_obstacle_envelope_geom_103" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_104" pos="-0.21679175 0.34229788 0.51982301">
+        <geom name="all_tabletop_obstacle_envelope_geom_104" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_105" pos="-0.25094056 0.36020371 0.55601007">
+        <geom name="all_tabletop_obstacle_envelope_geom_105" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_106" pos="-0.19934316 0.35672319 0.50457013">
+        <geom name="all_tabletop_obstacle_envelope_geom_106" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_107" pos="-0.21161418 0.35017404 0.53737640">
+        <geom name="all_tabletop_obstacle_envelope_geom_107" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_108" pos="-0.20455074 0.37485164 0.58048719">
+        <geom name="all_tabletop_obstacle_envelope_geom_108" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_109" pos="-0.20537512 0.34892249 0.50446969">
+        <geom name="all_tabletop_obstacle_envelope_geom_109" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_110" pos="-0.20247175 0.36992273 0.59160548">
+        <geom name="all_tabletop_obstacle_envelope_geom_110" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_111" pos="-0.25490451 0.34778485 0.53222960">
+        <geom name="all_tabletop_obstacle_envelope_geom_111" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_112" pos="-0.19640630 0.35778445 0.53148764">
+        <geom name="all_tabletop_obstacle_envelope_geom_112" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_113" pos="-0.21544211 0.35838884 0.58494228">
+        <geom name="all_tabletop_obstacle_envelope_geom_113" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_114" pos="-0.22133017 0.36767441 0.53727663">
+        <geom name="all_tabletop_obstacle_envelope_geom_114" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_115" pos="-0.19822815 0.35687301 0.58087963">
+        <geom name="all_tabletop_obstacle_envelope_geom_115" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_116" pos="-0.19248013 0.35990688 0.50776649">
+        <geom name="all_tabletop_obstacle_envelope_geom_116" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_117" pos="-0.24861245 0.35515141 0.53219295">
+        <geom name="all_tabletop_obstacle_envelope_geom_117" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_118" pos="-0.22810586 0.34236071 0.54992932">
+        <geom name="all_tabletop_obstacle_envelope_geom_118" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_119" pos="-0.22968487 0.34742823 0.51976818">
+        <geom name="all_tabletop_obstacle_envelope_geom_119" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_120" pos="-0.24333097 0.33607715 0.51324981">
+        <geom name="all_tabletop_obstacle_envelope_geom_120" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_121" pos="-0.24430899 0.35620099 0.58497626">
+        <geom name="all_tabletop_obstacle_envelope_geom_121" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_122" pos="-0.24428034 0.35712829 0.51313603">
+        <geom name="all_tabletop_obstacle_envelope_geom_122" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_123" pos="-0.20462596 0.37547863 0.51357883">
+        <geom name="all_tabletop_obstacle_envelope_geom_123" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_124" pos="-0.23657528 0.36049220 0.56143278">
+        <geom name="all_tabletop_obstacle_envelope_geom_124" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_125" pos="-0.22774982 0.34324160 0.50726563">
+        <geom name="all_tabletop_obstacle_envelope_geom_125" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_126" pos="-0.21393493 0.34480253 0.50739807">
+        <geom name="all_tabletop_obstacle_envelope_geom_126" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_127" pos="-0.19596887 0.35203156 0.59145236">
+        <geom name="all_tabletop_obstacle_envelope_geom_127" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_128" pos="0.02963841 0.42226362 0.57980275">
+        <geom name="all_tabletop_obstacle_envelope_geom_128" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_129" pos="0.05179035 0.41097507 0.60282505">
+        <geom name="all_tabletop_obstacle_envelope_geom_129" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_130" pos="0.06195495 0.40804151 0.57044715">
+        <geom name="all_tabletop_obstacle_envelope_geom_130" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_131" pos="0.04025751 0.41740003 0.55831134">
+        <geom name="all_tabletop_obstacle_envelope_geom_131" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_132" pos="0.05436752 0.41152364 0.61730826">
+        <geom name="all_tabletop_obstacle_envelope_geom_132" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_133" pos="0.05758298 0.40842903 0.55685121">
+        <geom name="all_tabletop_obstacle_envelope_geom_133" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_134" pos="0.06116898 0.41821027 0.58626831">
+        <geom name="all_tabletop_obstacle_envelope_geom_134" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_135" pos="0.06097209 0.42293307 0.57547462">
+        <geom name="all_tabletop_obstacle_envelope_geom_135" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_136" pos="0.07336397 0.40629429 0.57618082">
+        <geom name="all_tabletop_obstacle_envelope_geom_136" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_137" pos="0.04112724 0.41831857 0.54369676">
+        <geom name="all_tabletop_obstacle_envelope_geom_137" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_138" pos="0.06290744 0.41073534 0.52200848">
+        <geom name="all_tabletop_obstacle_envelope_geom_138" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_139" pos="0.04069458 0.41870844 0.52617371">
+        <geom name="all_tabletop_obstacle_envelope_geom_139" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_140" pos="0.05697869 0.41039371 0.59027666">
+        <geom name="all_tabletop_obstacle_envelope_geom_140" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_141" pos="0.08668274 0.40293476 0.57479155">
+        <geom name="all_tabletop_obstacle_envelope_geom_141" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_142" pos="0.06854108 0.40977067 0.53759092">
+        <geom name="all_tabletop_obstacle_envelope_geom_142" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_143" pos="0.04167986 0.41872507 0.50936407">
+        <geom name="all_tabletop_obstacle_envelope_geom_143" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_144" pos="0.05877021 0.41235113 0.54352450">
+        <geom name="all_tabletop_obstacle_envelope_geom_144" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_145" pos="0.06264617 0.40845534 0.50510836">
+        <geom name="all_tabletop_obstacle_envelope_geom_145" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_146" pos="0.04308549 0.41645262 0.58114421">
+        <geom name="all_tabletop_obstacle_envelope_geom_146" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_147" pos="0.03683665 0.41079438 0.50463682">
+        <geom name="all_tabletop_obstacle_envelope_geom_147" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_148" pos="0.03296003 0.42117339 0.51636577">
+        <geom name="all_tabletop_obstacle_envelope_geom_148" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_149" pos="0.05142238 0.40375572 0.61637962">
+        <geom name="all_tabletop_obstacle_envelope_geom_149" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_150" pos="0.06600714 0.41636160 0.57003361">
+        <geom name="all_tabletop_obstacle_envelope_geom_150" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_151" pos="0.04485267 0.41336903 0.61117059">
+        <geom name="all_tabletop_obstacle_envelope_geom_151" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_152" pos="0.06512105 0.41524908 0.55613744">
+        <geom name="all_tabletop_obstacle_envelope_geom_152" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_153" pos="0.03335813 0.41868258 0.50344908">
+        <geom name="all_tabletop_obstacle_envelope_geom_153" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_154" pos="0.05780512 0.40190303 0.58514130">
+        <geom name="all_tabletop_obstacle_envelope_geom_154" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_155" pos="0.04517988 0.41215032 0.50266373">
+        <geom name="all_tabletop_obstacle_envelope_geom_155" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_156" pos="0.06538823 0.40187439 0.58549690">
+        <geom name="all_tabletop_obstacle_envelope_geom_156" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_157" pos="0.05214953 0.41361007 0.57445526">
+        <geom name="all_tabletop_obstacle_envelope_geom_157" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_158" pos="0.04261925 0.42662054 0.50247121">
+        <geom name="all_tabletop_obstacle_envelope_geom_158" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_159" pos="0.05837487 0.42153138 0.56187433">
+        <geom name="all_tabletop_obstacle_envelope_geom_159" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_160" pos="0.06778689 0.35181683 0.53565568">
+        <geom name="all_tabletop_obstacle_envelope_geom_160" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_161" pos="0.02840148 0.33922708 0.51084512">
+        <geom name="all_tabletop_obstacle_envelope_geom_161" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_162" pos="0.02303778 0.34478179 0.53639668">
+        <geom name="all_tabletop_obstacle_envelope_geom_162" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_163" pos="-0.01379934 0.33814114 0.53679895">
+        <geom name="all_tabletop_obstacle_envelope_geom_163" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_164" pos="0.06269612 0.34235603 0.54167682">
+        <geom name="all_tabletop_obstacle_envelope_geom_164" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_165" pos="-0.01355434 0.33222347 0.51250958">
+        <geom name="all_tabletop_obstacle_envelope_geom_165" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_166" pos="-0.06593712 0.36399788 0.52055436">
+        <geom name="all_tabletop_obstacle_envelope_geom_166" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_167" pos="-0.03728260 0.33775386 0.52695811">
+        <geom name="all_tabletop_obstacle_envelope_geom_167" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_168" pos="0.06329564 0.33851478 0.53510499">
+        <geom name="all_tabletop_obstacle_envelope_geom_168" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_169" pos="-0.06477068 0.34326163 0.51328713">
+        <geom name="all_tabletop_obstacle_envelope_geom_169" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_170" pos="0.07505225 0.34504265 0.51036519">
+        <geom name="all_tabletop_obstacle_envelope_geom_170" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_171" pos="-0.07315449 0.36302373 0.51002145">
+        <geom name="all_tabletop_obstacle_envelope_geom_171" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_172" pos="-0.07295090 0.37655342 0.51200080">
+        <geom name="all_tabletop_obstacle_envelope_geom_172" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_173" pos="-0.06248198 0.33108905 0.52913976">
+        <geom name="all_tabletop_obstacle_envelope_geom_173" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_174" pos="0.07073214 0.33427534 0.51082677">
+        <geom name="all_tabletop_obstacle_envelope_geom_174" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_175" pos="0.00364507 0.33356690 0.53686941">
+        <geom name="all_tabletop_obstacle_envelope_geom_175" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_176" pos="-0.04290260 0.36369765 0.51644921">
+        <geom name="all_tabletop_obstacle_envelope_geom_176" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_177" pos="-0.08272374 0.33476698 0.52830249">
+        <geom name="all_tabletop_obstacle_envelope_geom_177" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_178" pos="-0.06332051 0.33620957 0.54489779">
+        <geom name="all_tabletop_obstacle_envelope_geom_178" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_179" pos="-0.06483021 0.33135775 0.50871640">
+        <geom name="all_tabletop_obstacle_envelope_geom_179" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_180" pos="0.02088587 0.32958773 0.52971518">
+        <geom name="all_tabletop_obstacle_envelope_geom_180" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_181" pos="-0.09064750 0.36157393 0.51089263">
+        <geom name="all_tabletop_obstacle_envelope_geom_181" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_182" pos="-0.08230133 0.33452427 0.51053959">
+        <geom name="all_tabletop_obstacle_envelope_geom_182" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_183" pos="0.00831934 0.32830554 0.51010793">
+        <geom name="all_tabletop_obstacle_envelope_geom_183" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_184" pos="-0.07793570 0.37198737 0.51449335">
+        <geom name="all_tabletop_obstacle_envelope_geom_184" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_185" pos="0.02735833 0.33114442 0.53720200">
+        <geom name="all_tabletop_obstacle_envelope_geom_185" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_186" pos="0.05632323 0.35373124 0.51103055">
+        <geom name="all_tabletop_obstacle_envelope_geom_186" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_187" pos="-0.01147179 0.34318715 0.51102144">
+        <geom name="all_tabletop_obstacle_envelope_geom_187" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_188" pos="-0.05477543 0.36490858 0.51022547">
+        <geom name="all_tabletop_obstacle_envelope_geom_188" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_189" pos="0.08023313 0.34274611 0.53567719">
+        <geom name="all_tabletop_obstacle_envelope_geom_189" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_190" pos="-0.06516710 0.35916796 0.51150274">
+        <geom name="all_tabletop_obstacle_envelope_geom_190" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_191" pos="0.08597319 0.33581537 0.53536540">
+        <geom name="all_tabletop_obstacle_envelope_geom_191" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_192" pos="-0.14152621 0.43976095 0.51769829">
+        <geom name="all_tabletop_obstacle_envelope_geom_192" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_193" pos="-0.14660661 0.46836376 0.60176593">
+        <geom name="all_tabletop_obstacle_envelope_geom_193" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_194" pos="-0.15077604 0.46514606 0.58677435">
+        <geom name="all_tabletop_obstacle_envelope_geom_194" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_195" pos="-0.17193845 0.44150388 0.55442083">
+        <geom name="all_tabletop_obstacle_envelope_geom_195" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_196" pos="-0.15402955 0.45342875 0.54833657">
+        <geom name="all_tabletop_obstacle_envelope_geom_196" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_197" pos="-0.17274152 0.47332206 0.55571425">
+        <geom name="all_tabletop_obstacle_envelope_geom_197" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_198" pos="-0.17137513 0.47613707 0.52627939">
+        <geom name="all_tabletop_obstacle_envelope_geom_198" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_199" pos="-0.14628753 0.45609438 0.60732323">
+        <geom name="all_tabletop_obstacle_envelope_geom_199" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_200" pos="-0.14132297 0.47269559 0.55325240">
+        <geom name="all_tabletop_obstacle_envelope_geom_200" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_201" pos="-0.14792977 0.45031506 0.57155836">
+        <geom name="all_tabletop_obstacle_envelope_geom_201" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_202" pos="-0.14632964 0.44448504 0.58710599">
+        <geom name="all_tabletop_obstacle_envelope_geom_202" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_203" pos="-0.15225330 0.42601869 0.50697511">
+        <geom name="all_tabletop_obstacle_envelope_geom_203" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_204" pos="-0.15764491 0.47071558 0.60733360">
+        <geom name="all_tabletop_obstacle_envelope_geom_204" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_205" pos="-0.16661555 0.45224679 0.60733348">
+        <geom name="all_tabletop_obstacle_envelope_geom_205" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_206" pos="-0.14240304 0.45811182 0.51987082">
+        <geom name="all_tabletop_obstacle_envelope_geom_206" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_207" pos="-0.16634160 0.48164463 0.50922006">
+        <geom name="all_tabletop_obstacle_envelope_geom_207" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_208" pos="-0.18372001 0.47183034 0.51286173">
+        <geom name="all_tabletop_obstacle_envelope_geom_208" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_209" pos="-0.17650886 0.44367635 0.52036428">
+        <geom name="all_tabletop_obstacle_envelope_geom_209" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_210" pos="-0.14036678 0.47374162 0.50883359">
+        <geom name="all_tabletop_obstacle_envelope_geom_210" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_211" pos="-0.16792309 0.42819768 0.50775999">
+        <geom name="all_tabletop_obstacle_envelope_geom_211" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_212" pos="-0.18943796 0.45473838 0.50795472">
+        <geom name="all_tabletop_obstacle_envelope_geom_212" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_213" pos="-0.17104521 0.47022250 0.58998322">
+        <geom name="all_tabletop_obstacle_envelope_geom_213" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_214" pos="-0.17366032 0.44483891 0.58729821">
+        <geom name="all_tabletop_obstacle_envelope_geom_214" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_215" pos="-0.15716958 0.47055954 0.51110810">
+        <geom name="all_tabletop_obstacle_envelope_geom_215" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_216" pos="-0.13372220 0.45804614 0.50545019">
+        <geom name="all_tabletop_obstacle_envelope_geom_216" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_217" pos="-0.13794605 0.47739148 0.52672064">
+        <geom name="all_tabletop_obstacle_envelope_geom_217" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_218" pos="-0.16308366 0.43512431 0.59894943">
+        <geom name="all_tabletop_obstacle_envelope_geom_218" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_219" pos="-0.16546582 0.45070255 0.51928824">
+        <geom name="all_tabletop_obstacle_envelope_geom_219" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_220" pos="-0.15374555 0.47230461 0.52534914">
+        <geom name="all_tabletop_obstacle_envelope_geom_220" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_221" pos="-0.16925606 0.46018884 0.57966328">
+        <geom name="all_tabletop_obstacle_envelope_geom_221" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_222" pos="-0.15596189 0.47155407 0.57304364">
+        <geom name="all_tabletop_obstacle_envelope_geom_222" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_223" pos="-0.15826581 0.44698000 0.58836842">
+        <geom name="all_tabletop_obstacle_envelope_geom_223" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_224" pos="0.04833895 0.27811685 0.50984788">
+        <geom name="all_tabletop_obstacle_envelope_geom_224" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_225" pos="0.07282942 0.26395562 0.53543282">
+        <geom name="all_tabletop_obstacle_envelope_geom_225" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_226" pos="0.04702938 0.27664506 0.52622253">
+        <geom name="all_tabletop_obstacle_envelope_geom_226" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_227" pos="0.03026630 0.29042420 0.54375952">
+        <geom name="all_tabletop_obstacle_envelope_geom_227" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_228" pos="0.05612300 0.27697241 0.54282522">
+        <geom name="all_tabletop_obstacle_envelope_geom_228" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_229" pos="0.04222533 0.28811428 0.51883078">
+        <geom name="all_tabletop_obstacle_envelope_geom_229" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_230" pos="0.03050550 0.29363722 0.52361357">
+        <geom name="all_tabletop_obstacle_envelope_geom_230" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_231" pos="0.05290685 0.26456401 0.53384894">
+        <geom name="all_tabletop_obstacle_envelope_geom_231" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_232" pos="0.02383200 0.29262990 0.53189063">
+        <geom name="all_tabletop_obstacle_envelope_geom_232" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_233" pos="0.08190666 0.26067540 0.51630479">
+        <geom name="all_tabletop_obstacle_envelope_geom_233" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_234" pos="0.02363375 0.27984551 0.51115948">
+        <geom name="all_tabletop_obstacle_envelope_geom_234" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_235" pos="0.06310042 0.27620432 0.51772112">
+        <geom name="all_tabletop_obstacle_envelope_geom_235" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_236" pos="0.02183110 0.29341990 0.51440912">
+        <geom name="all_tabletop_obstacle_envelope_geom_236" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_237" pos="0.04369687 0.26675946 0.50993985">
+        <geom name="all_tabletop_obstacle_envelope_geom_237" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_238" pos="0.06425840 0.25700763 0.51207376">
+        <geom name="all_tabletop_obstacle_envelope_geom_238" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_239" pos="0.04821073 0.29352289 0.53013760">
+        <geom name="all_tabletop_obstacle_envelope_geom_239" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_240" pos="0.07009247 0.27578157 0.52388394">
+        <geom name="all_tabletop_obstacle_envelope_geom_240" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_241" pos="0.05534796 0.28768158 0.51135796">
+        <geom name="all_tabletop_obstacle_envelope_geom_241" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_242" pos="0.03466476 0.27530158 0.53549361">
+        <geom name="all_tabletop_obstacle_envelope_geom_242" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_243" pos="0.03613869 0.30103549 0.51093137">
+        <geom name="all_tabletop_obstacle_envelope_geom_243" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_244" pos="0.04387101 0.26685509 0.52142066">
+        <geom name="all_tabletop_obstacle_envelope_geom_244" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_245" pos="0.07516721 0.27846250 0.51053578">
+        <geom name="all_tabletop_obstacle_envelope_geom_245" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_246" pos="0.06645621 0.25647771 0.52409130">
+        <geom name="all_tabletop_obstacle_envelope_geom_246" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_247" pos="0.07220057 0.26440650 0.51615554">
+        <geom name="all_tabletop_obstacle_envelope_geom_247" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_248" pos="0.06231063 0.27096835 0.51016486">
+        <geom name="all_tabletop_obstacle_envelope_geom_248" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_249" pos="0.07326560 0.27191031 0.51125163">
+        <geom name="all_tabletop_obstacle_envelope_geom_249" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_250" pos="0.05092056 0.26602373 0.52370965">
+        <geom name="all_tabletop_obstacle_envelope_geom_250" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_251" pos="0.07329861 0.27370751 0.54136729">
+        <geom name="all_tabletop_obstacle_envelope_geom_251" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_252" pos="0.03412434 0.27645931 0.52028215">
+        <geom name="all_tabletop_obstacle_envelope_geom_252" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_253" pos="0.02074492 0.28020516 0.52416998">
+        <geom name="all_tabletop_obstacle_envelope_geom_253" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_254" pos="0.06587180 0.27860564 0.53248239">
+        <geom name="all_tabletop_obstacle_envelope_geom_254" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+      <body name="all_tabletop_obstacle_envelope_255" pos="0.04758583 0.28627726 0.53170341">
+        <geom name="all_tabletop_obstacle_envelope_geom_255" type="sphere" size="0.02000000" rgba="0.1 0.45 1 0.22" contype="0" conaffinity="0" group="6" />
+      </body>
+    </body>
+  </worldbody>
+  <keyframe>
+    <key name="left_gripper_88mm_open" ctrl="0 0 0 0 0 0 0 0.044 0.044 0 0 0 0 0 0 0 0 0" />
+  </keyframe>
+</mujoco>

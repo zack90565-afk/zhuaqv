@@ -1,0 +1,556 @@
+{
+  "name": "eight_object_pick_place_sequence_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm",
+  "description": "Based on the X-10cm/Y-3cm grasp-side variant, shifts every task-relevant non-robot scene object by X-0.05m. This includes grasp/place tables, grasp/place regions, and all grasp objects. Grasp TCP and placement body/TCP poses are shifted by the same X offset.",
+  "base_scene_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\scenes\\bundles\\openarm_left_grasp_scene_package\\openarm_left_grasp_scene_package\\v1\\openarm_left_table_scene_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm.xml",
+  "visualization_scene_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\scenes\\bundles\\openarm_left_grasp_scene_package\\openarm_left_grasp_scene_package\\v1\\openarm_left_table_scene_8_grasp_and_place_tcp_visualization.xml",
+  "table_y_shift_m": 0.1,
+  "num_tasks": 8,
+  "task_order": [
+    "cole_hardware_mug",
+    "granimals_wagon",
+    "ramekin_deep_colors",
+    "talking_thomas",
+    "philips_sonicare_box",
+    "stacking_bear",
+    "dino_5",
+    "grandfather_doll"
+  ],
+  "tasks": [
+    {
+      "task_index": 0,
+      "object_body_name": "cole_hardware_mug",
+      "target_region": "B",
+      "base_pick_anchor_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_place_anchor_xyz": [
+        -0.08,
+        0.0,
+        0.0
+      ],
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\cole_hardware_mug_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\cole_hardware_mug_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\cole_hardware_mug_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position_world_ypos10cm": [
+        -0.5296048521995544,
+        0.07519254833459854,
+        0.4998812973499298
+      ],
+      "place_tcp_position_world_ypos10cm": [
+        -0.5538862347602844,
+        0.06057891994714737,
+        0.5433409214019775
+      ],
+      "grasp_tcp_position_world_xneg10cm_yneg3cm": [
+        -0.294613242149353,
+        0.19826176762580872,
+        0.5434696078300476
+      ],
+      "place_body_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.5296048521995544,
+        0.07519254833459854,
+        0.4998812973499298
+      ],
+      "place_tcp_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.5538862347602844,
+        0.06057891994714737,
+        0.5433409214019775
+      ],
+      "grasp_tcp_position_world_scene_xneg5cm": [
+        -0.344613254070282,
+        0.19826176762580872,
+        0.5434696078300476
+      ],
+      "place_body_position_world_scene_xneg5cm": [
+        -0.5796048641204834,
+        0.07519254833459854,
+        0.4998812973499298
+      ],
+      "place_tcp_position_world_scene_xneg5cm": [
+        -0.6038862466812134,
+        0.06057891994714737,
+        0.5433409214019775
+      ]
+    },
+    {
+      "task_index": 1,
+      "object_body_name": "granimals_wagon",
+      "target_region": "A",
+      "base_pick_anchor_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_place_anchor_xyz": [
+        -0.08,
+        -0.03,
+        0.0
+      ],
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\granimals_wagon_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\granimals_wagon_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\granimals_wagon_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position_world_ypos10cm": [
+        -0.5072557330131531,
+        -0.1258498674631119,
+        0.4998878836631775
+      ],
+      "place_tcp_position_world_ypos10cm": [
+        -0.5037535429000854,
+        -0.13278047740459442,
+        0.5356423854827881
+      ],
+      "grasp_tcp_position_world_xneg10cm_yneg3cm": [
+        -0.10175757855176926,
+        0.3062821924686432,
+        0.5357745289802551
+      ],
+      "place_body_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.5072557330131531,
+        -0.1258498674631119,
+        0.4998878836631775
+      ],
+      "place_tcp_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.5037535429000854,
+        -0.13278047740459442,
+        0.5356423854827881
+      ],
+      "grasp_tcp_position_world_scene_xneg5cm": [
+        -0.15175758302211761,
+        0.3062821924686432,
+        0.5357745289802551
+      ],
+      "place_body_position_world_scene_xneg5cm": [
+        -0.557255744934082,
+        -0.1258498674631119,
+        0.4998878836631775
+      ],
+      "place_tcp_position_world_scene_xneg5cm": [
+        -0.5537535548210144,
+        -0.13278047740459442,
+        0.5356423854827881
+      ]
+    },
+    {
+      "task_index": 2,
+      "object_body_name": "ramekin_deep_colors",
+      "target_region": "B",
+      "base_pick_anchor_xyz": [
+        0.03,
+        0.0,
+        -0.1
+      ],
+      "base_place_anchor_xyz": [
+        -0.08,
+        0.0,
+        -0.1
+      ],
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\ramekin_deep_colors_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\ramekin_deep_colors_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\ramekin_deep_colors_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_zrot90_scene_xneg5cm.npy",
+      "place_body_position_world_ypos10cm": [
+        -0.43780702352523804,
+        0.1045098826289177,
+        0.49989643692970276
+      ],
+      "place_tcp_position_world_ypos10cm": [
+        -0.4322490096092224,
+        0.11103736609220505,
+        0.5140958428382874
+      ],
+      "grasp_pose_adjustment": {
+        "method": "left_rim_approx_initial_gripper_parallel_mujoco_ik",
+        "note": "Cup-rim grasp on the left/world-X-negative side of the object center plane. Orientation is not hard-constrained; it is selected from MuJoCo-reachable TCP solutions closest to the initial gripper TCP orientation. Errors are evaluated in OpenArm control TCP frame after DEFAULT_TCP_AXIS_MAPPING.",
+        "source_backup_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\ramekin_deep_colors_grasp_tcp_pose_xneg15cm_yneg3cm.before_left_approx_parallel.npy",
+        "angle_delta_deg": 15.0,
+        "radius_scale": 1.0,
+        "local_z_delta_m": 0.006,
+        "approx_parallel_err_deg_to_initial_tcp": 80.06326293945312,
+        "grasp_pos_err_m": 0.0018214719602838159,
+        "grasp_ori_err_deg_control_frame": 0.0,
+        "pregrasp_pos_err_m": 0.015341767109930515,
+        "pregrasp_ori_err_deg_control_frame": 5.786552429199219,
+        "axis_remap_correction": {
+          "source_backup_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\ramekin_deep_colors_grasp_tcp_pose_xneg15cm_yneg3cm.before_axis_remap.npy",
+          "rule": "new_x=-old_z, new_y=-old_x, new_z=old_y",
+          "reason": "Correct ramekin grasp TCP visualization axes: old green should be blue, old red should be -green, old blue should be -red.",
+          "position_unchanged": true,
+          "determinant": 1.0
+        },
+        "green_axis_180_flip": {
+          "source_backup_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\ramekin_deep_colors_grasp_tcp_pose_xneg15cm_yneg3cm.before_green_axis_180.npy",
+          "rule": "new_x=-old_x, new_y=old_y, new_z=-old_z",
+          "equivalent_rotation": "rotate 180deg around TCP local green/Y axis",
+          "position_unchanged": true,
+          "determinant": 1.0
+        }
+      },
+      "grasp_tcp_position_world_xneg10cm_yneg3cm": [
+        -0.17939764261245728,
+        0.20776499807834625,
+        0.5142293572425842
+      ],
+      "place_body_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.43780702352523804,
+        0.1045098826289177,
+        0.49989643692970276
+      ],
+      "place_tcp_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.4443345069885254,
+        0.11006787419319153,
+        0.5140957832336426
+      ],
+      "grasp_tcp_position_world_scene_xneg5cm": [
+        -0.23061373829841614,
+        0.20588617026805878,
+        0.5202293395996094
+      ],
+      "place_body_position_world_scene_xneg5cm": [
+        -0.487807035446167,
+        0.1045098826289177,
+        0.49989643692970276
+      ],
+      "place_tcp_position_world_scene_xneg5cm": [
+        -0.49433451890945435,
+        0.11006787419319153,
+        0.5140957832336426
+      ]
+    },
+    {
+      "task_index": 3,
+      "object_body_name": "talking_thomas",
+      "target_region": "C",
+      "base_pick_anchor_xyz": [
+        0.03,
+        0.0,
+        -0.1
+      ],
+      "base_place_anchor_xyz": [
+        -0.08,
+        0.0,
+        -0.1
+      ],
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\talking_thomas_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\talking_thomas_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\talking_thomas_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position_world_ypos10cm": [
+        -0.522197961807251,
+        0.2555987536907196,
+        0.49986743927001953
+      ],
+      "place_tcp_position_world_ypos10cm": [
+        -0.5201674103736877,
+        0.2613612413406372,
+        0.535327136516571
+      ],
+      "grasp_tcp_position_world_xneg10cm_yneg3cm": [
+        -0.04833848029375076,
+        0.21412666141986847,
+        0.5354496836662292
+      ],
+      "place_body_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.522197961807251,
+        0.2555987536907196,
+        0.49986743927001953
+      ],
+      "place_tcp_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.5201674103736877,
+        0.2613612413406372,
+        0.535327136516571
+      ],
+      "grasp_tcp_position_world_scene_xneg5cm": [
+        -0.09833848476409912,
+        0.21412666141986847,
+        0.5354496836662292
+      ],
+      "place_body_position_world_scene_xneg5cm": [
+        -0.5721979737281799,
+        0.2555987536907196,
+        0.49986743927001953
+      ],
+      "place_tcp_position_world_scene_xneg5cm": [
+        -0.5701674222946167,
+        0.2613612413406372,
+        0.535327136516571
+      ]
+    },
+    {
+      "task_index": 4,
+      "object_body_name": "philips_sonicare_box",
+      "target_region": "A",
+      "base_pick_anchor_xyz": [
+        0.0,
+        0.05,
+        -0.1
+      ],
+      "base_place_anchor_xyz": [
+        -0.08,
+        -0.03,
+        -0.1
+      ],
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\philips_sonicare_box_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\philips_sonicare_box_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\philips_sonicare_box_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position_world_ypos10cm": [
+        -0.4690246880054474,
+        -0.0417455318570137,
+        0.49987444281578064
+      ],
+      "place_tcp_position_world_ypos10cm": [
+        -0.4835958182811737,
+        -0.05491606146097183,
+        0.5797048211097717
+      ],
+      "grasp_tcp_position_world_xneg10cm_yneg3cm": [
+        -0.31957094073295594,
+        0.3317405879497528,
+        0.5798304080963135
+      ],
+      "place_body_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.4690246880054474,
+        -0.0417455318570137,
+        0.49987444281578064
+      ],
+      "place_tcp_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.4835958182811737,
+        -0.05491606146097183,
+        0.5797048211097717
+      ],
+      "grasp_tcp_position_world_scene_xneg5cm": [
+        -0.36957094073295593,
+        0.3317405879497528,
+        0.5798304080963135
+      ],
+      "place_body_position_world_scene_xneg5cm": [
+        -0.519024670124054,
+        -0.0417455318570137,
+        0.49987444281578064
+      ],
+      "place_tcp_position_world_scene_xneg5cm": [
+        -0.5335958003997803,
+        -0.05491606146097183,
+        0.5797048211097717
+      ]
+    },
+    {
+      "task_index": 5,
+      "object_body_name": "stacking_bear",
+      "target_region": "C",
+      "base_pick_anchor_xyz": [
+        0.0,
+        0.05,
+        -0.1
+      ],
+      "base_place_anchor_xyz": [
+        -0.08,
+        0.0,
+        -0.1
+      ],
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\stacking_bear_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\stacking_bear_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\stacking_bear_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_lower_scene_xneg5cm.npy",
+      "place_body_position_world_ypos10cm": [
+        -0.5061799883842468,
+        0.33772701025009155,
+        0.4998634457588196
+      ],
+      "place_tcp_position_world_ypos10cm": [
+        -0.5082523822784424,
+        0.3353406488895416,
+        0.5672734379768372
+      ],
+      "grasp_tcp_position_world_xneg10cm_yneg3cm": [
+        -0.26299114227294923,
+        0.4243701696395874,
+        0.5673900246620178
+      ],
+      "place_body_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.5061799883842468,
+        0.33772701025009155,
+        0.4998634457588196
+      ],
+      "place_tcp_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.5082523822784424,
+        0.3353406488895416,
+        0.5672734379768372
+      ],
+      "grasp_tcp_position_world_scene_xneg5cm": [
+        -0.3129911422729492,
+        0.4243701696395874,
+        0.5673900246620178
+      ],
+      "place_body_position_world_scene_xneg5cm": [
+        -0.5561800003051758,
+        0.33772701025009155,
+        0.4998634457588196
+      ],
+      "place_tcp_position_world_scene_xneg5cm": [
+        -0.5582523941993713,
+        0.3353406488895416,
+        0.5672734379768372
+      ],
+      "grasp_pose_adjustment": {
+        "axis_fix_20260529": "new_x=-old_z, new_y=-old_x, new_z=old_y; position unchanged"
+      }
+    },
+    {
+      "task_index": 6,
+      "object_body_name": "dino_5",
+      "target_region": "C",
+      "base_pick_anchor_xyz": [
+        0.0,
+        0.05,
+        -0.1
+      ],
+      "base_place_anchor_xyz": [
+        -0.08,
+        0.0,
+        -0.1
+      ],
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\dino_5_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\dino_5_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\dino_5_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_lower_rotneg45_scene_xneg5cm.npy",
+      "place_body_position_world_ypos10cm": [
+        -0.4280858635902405,
+        0.24071262776851654,
+        0.4998849034309387
+      ],
+      "place_tcp_position_world_ypos10cm": [
+        -0.44941356778144836,
+        0.29827848076820374,
+        0.5249260067939758
+      ],
+      "grasp_pose_adjustment": {
+        "method": "mujoco_ik_position_first_reachable_orientation_on_object_envelope",
+        "object_local_tcp_position": [
+          0.015751976519823074,
+          -0.002502744784578681,
+          0.03200000151991844
+        ],
+        "base_pick_anchor_xyz_used": [
+          0.0,
+          0.05000000074505806,
+          -0.10000000149011612
+        ],
+        "mujoco_ik_pos_err_m": 0.00011230126256123185,
+        "mujoco_ik_ori_err_deg": 0.0,
+        "note": "Position is placed on the dino_5 collision envelope; orientation is reconstructed from a MuJoCo-reachable TCP pose at the task pick anchor.",
+        "axis_fix_20260529_user_spec": "new_x=-old_z, new_y=-old_x, new_z=old_y; position unchanged",
+        "axis_fix_position_unchanged_world": [
+          -0.24068646132946014,
+          0.4190698266029358,
+          0.5320200324058533
+        ]
+      },
+      "grasp_tcp_position_world_xneg10cm_yneg3cm": [
+        -0.19068646132946016,
+        0.4190698266029358,
+        0.5320200324058533
+      ],
+      "place_body_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.4280858635902405,
+        0.24071262776851654,
+        0.4998849034309387
+      ],
+      "place_tcp_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.44941356778144836,
+        0.29827848076820374,
+        0.5249260067939758
+      ],
+      "grasp_tcp_position_world_scene_xneg5cm": [
+        -0.24068646132946014,
+        0.4190698266029358,
+        0.5320200324058533
+      ],
+      "place_body_position_world_scene_xneg5cm": [
+        -0.47808587551116943,
+        0.24071262776851654,
+        0.4998849034309387
+      ],
+      "place_tcp_position_world_scene_xneg5cm": [
+        -0.4994135797023773,
+        0.29827848076820374,
+        0.5249260067939758
+      ]
+    },
+    {
+      "task_index": 7,
+      "object_body_name": "grandfather_doll",
+      "target_region": "C",
+      "base_pick_anchor_xyz": [
+        0.03,
+        0.04,
+        -0.1
+      ],
+      "base_place_anchor_xyz": [
+        -0.08,
+        0.0,
+        -0.1
+      ],
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\grandfather_doll_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\grandfather_doll_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\grandfather_doll_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position_world_ypos10cm": [
+        -0.4239960014820099,
+        0.3140682280063629,
+        0.4998694360256195
+      ],
+      "place_tcp_position_world_ypos10cm": [
+        -0.4248749911785126,
+        0.31717416644096375,
+        0.5375542044639587
+      ],
+      "grasp_tcp_position_world_xneg10cm_yneg3cm": [
+        -0.04530219435691833,
+        0.3856503963470459,
+        0.5376847386360168
+      ],
+      "place_body_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.4239960014820099,
+        0.3140682280063629,
+        0.4998694360256195
+      ],
+      "place_tcp_position_world_ypos10cm_grasp_table_xneg10cm_yneg3cm": [
+        -0.4248749911785126,
+        0.31717416644096375,
+        0.5375542044639587
+      ],
+      "grasp_tcp_position_world_scene_xneg5cm": [
+        -0.09530219435691833,
+        0.3856503963470459,
+        0.5376847386360168
+      ],
+      "place_body_position_world_scene_xneg5cm": [
+        -0.47399601340293884,
+        0.3140682280063629,
+        0.4998694360256195
+      ],
+      "place_tcp_position_world_scene_xneg5cm": [
+        -0.47487500309944153,
+        0.31717416644096375,
+        0.5375542044639587
+      ],
+      "grasp_pose_adjustment": {
+        "axis_fix_20260529": "new_x=-old_z, new_y=-old_x, new_z=old_y; position unchanged"
+      }
+    }
+  ],
+  "notes": [
+    "cole_hardware_mug uses the old task grasp pose, not cole_hardware_mug_tcp_pose.npy.",
+    "granimals_wagon uses the old flipped task grasp pose, not granimals_wagon_tcp_pose.npy.",
+    "Other objects use TCP poses from best_tcp_poses_contact_center.",
+    "granimals_wagon base_place_anchor_xyz set to [-0.08, -0.03, 0.0] for second-object placement.",
+    "philips_sonicare_box base_place_anchor_xyz set to [-0.08, -0.03, -0.1] for fifth-object placement."
+  ],
+  "grasp_table_x_shift_m": -0.15,
+  "grasp_table_y_shift_m": -0.03,
+  "grasp_object_x_shift_m": -0.15,
+  "grasp_object_y_shift_m": -0.03,
+  "place_table_x_shift_m": -0.05,
+  "place_region_shifted_with_table": false,
+  "place_targets_shifted_with_table": false,
+  "scene_global_object_x_shift_m": -0.05,
+  "place_region_x_shift_m": -0.05,
+  "place_targets_x_shift_m": -0.05
+}

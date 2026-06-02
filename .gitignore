@@ -1,0 +1,64 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Local environments and secrets
+.env
+.env.*
+.venv/
+venv/
+env/
+*.local
+
+# IDE/local machine
+.vscode/
+.idea/
+.codex
+
+# Runtime logs and diagnostics
+*.log
+MJDATA.TXT
+MJMODEL.TXT
+screenshot.png
+
+# Local/offline datasets and duplicated project copies
+datasets/
+zhuaqv-2/
+
+# Simulation outputs and generated media
+trajectory_recordings/
+exports/
+runs/
+outputs/
+experiments/archive/trajectory_recordings_old/
+
+# Temporary pose candidates created during tuning
+tmp_*
+
+# Archives should be shared via Releases/LFS/cloud storage, not normal Git
+*.zip
+*.7z
+*.rar
+
+# Generated scenes/targets from local experiments
+scenes/generated/
+generated_place_poses_ypos10cm/
+generated_place_poses_ypos10cm_xneg10cm_yneg3cm/
+generated_place_poses_ypos10cm_xpos8cm/
+generated_place_poses_ypos10cm_yneg8cm/
+
+# Keep the current canonical 8-object task assets versioned.
+!generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm/
+!generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm/**
+
+# Large model/checkpoint outputs. If a specific file must be shared, use Git LFS.
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.h5

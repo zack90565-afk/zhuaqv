@@ -1,0 +1,662 @@
+{
+  "base_scene": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\scenes\\bundles\\openarm_left_grasp_scene_package\\openarm_left_grasp_scene_package\\v1\\openarm_left_table_scene_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm.xml",
+  "task_json": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\eight_object_pick_place_sequence_jetson.json",
+  "shift_xyz_from_previous_variant": [
+    -0.05000000074505806,
+    0.0,
+    0.0
+  ],
+  "moved_scene_items": [
+    {
+      "name": "left_table_top_collision",
+      "old_pos": [
+        -0.02,
+        0.42,
+        0.475
+      ],
+      "new_pos": [
+        -0.07000000074505806,
+        0.42,
+        0.475
+      ]
+    },
+    {
+      "name": "left_table_leg_1",
+      "old_pos": [
+        -0.29,
+        0.18,
+        0.235
+      ],
+      "new_pos": [
+        -0.34000000074505804,
+        0.18,
+        0.235
+      ]
+    },
+    {
+      "name": "left_table_leg_2",
+      "old_pos": [
+        0.25,
+        0.18,
+        0.235
+      ],
+      "new_pos": [
+        0.19999999925494194,
+        0.18,
+        0.235
+      ]
+    },
+    {
+      "name": "left_table_leg_3",
+      "old_pos": [
+        -0.29,
+        0.66,
+        0.235
+      ],
+      "new_pos": [
+        -0.34000000074505804,
+        0.66,
+        0.235
+      ]
+    },
+    {
+      "name": "left_table_leg_4",
+      "old_pos": [
+        0.25,
+        0.66,
+        0.235
+      ],
+      "new_pos": [
+        0.19999999925494194,
+        0.66,
+        0.235
+      ]
+    },
+    {
+      "name": "target_table_top_collision",
+      "old_pos": [
+        -0.62,
+        0.1,
+        0.475
+      ],
+      "new_pos": [
+        -0.670000000745058,
+        0.1,
+        0.475
+      ]
+    },
+    {
+      "name": "target_table_leg_1",
+      "old_pos": [
+        -0.83,
+        -0.15,
+        0.235
+      ],
+      "new_pos": [
+        -0.880000000745058,
+        -0.15,
+        0.235
+      ]
+    },
+    {
+      "name": "target_table_leg_2",
+      "old_pos": [
+        -0.41,
+        -0.15,
+        0.235
+      ],
+      "new_pos": [
+        -0.46000000074505804,
+        -0.15,
+        0.235
+      ]
+    },
+    {
+      "name": "target_table_leg_3",
+      "old_pos": [
+        -0.83,
+        0.35,
+        0.235
+      ],
+      "new_pos": [
+        -0.880000000745058,
+        0.35,
+        0.235
+      ]
+    },
+    {
+      "name": "target_table_leg_4",
+      "old_pos": [
+        -0.41,
+        0.35,
+        0.235
+      ],
+      "new_pos": [
+        -0.46000000074505804,
+        0.35,
+        0.235
+      ]
+    },
+    {
+      "name": "class_zone_red",
+      "old_pos": [
+        -0.5,
+        -0.09,
+        0.503
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        -0.09,
+        0.503
+      ]
+    },
+    {
+      "name": "class_zone_red_front_border",
+      "old_pos": [
+        -0.5,
+        -0.184,
+        0.507
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        -0.184,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_red_back_border",
+      "old_pos": [
+        -0.5,
+        0.004,
+        0.507
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        0.004,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_red_left_border",
+      "old_pos": [
+        -0.634,
+        -0.09,
+        0.507
+      ],
+      "new_pos": [
+        -0.6840000007450581,
+        -0.09,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_red_right_border",
+      "old_pos": [
+        -0.366,
+        -0.09,
+        0.507
+      ],
+      "new_pos": [
+        -0.41600000074505805,
+        -0.09,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_red_center",
+      "old_pos": [
+        -0.5,
+        -0.09,
+        0.515
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        -0.09,
+        0.515
+      ]
+    },
+    {
+      "name": "class_zone_yellow",
+      "old_pos": [
+        -0.5,
+        0.1,
+        0.503
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        0.1,
+        0.503
+      ]
+    },
+    {
+      "name": "class_zone_yellow_front_border",
+      "old_pos": [
+        -0.5,
+        0.006,
+        0.507
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        0.006,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_yellow_back_border",
+      "old_pos": [
+        -0.5,
+        0.194,
+        0.507
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        0.194,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_yellow_left_border",
+      "old_pos": [
+        -0.634,
+        0.1,
+        0.507
+      ],
+      "new_pos": [
+        -0.6840000007450581,
+        0.1,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_yellow_right_border",
+      "old_pos": [
+        -0.366,
+        0.1,
+        0.507
+      ],
+      "new_pos": [
+        -0.41600000074505805,
+        0.1,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_yellow_center",
+      "old_pos": [
+        -0.5,
+        0.1,
+        0.515
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        0.1,
+        0.515
+      ]
+    },
+    {
+      "name": "class_zone_blue",
+      "old_pos": [
+        -0.5,
+        0.29,
+        0.503
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        0.29,
+        0.503
+      ]
+    },
+    {
+      "name": "class_zone_blue_front_border",
+      "old_pos": [
+        -0.5,
+        0.196,
+        0.507
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        0.196,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_blue_back_border",
+      "old_pos": [
+        -0.5,
+        0.384,
+        0.507
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        0.384,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_blue_left_border",
+      "old_pos": [
+        -0.634,
+        0.29,
+        0.507
+      ],
+      "new_pos": [
+        -0.6840000007450581,
+        0.29,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_blue_right_border",
+      "old_pos": [
+        -0.366,
+        0.29,
+        0.507
+      ],
+      "new_pos": [
+        -0.41600000074505805,
+        0.29,
+        0.507
+      ]
+    },
+    {
+      "name": "class_zone_blue_center",
+      "old_pos": [
+        -0.5,
+        0.29,
+        0.515
+      ],
+      "new_pos": [
+        -0.5500000007450581,
+        0.29,
+        0.515
+      ]
+    },
+    {
+      "name": "object_table_center",
+      "old_pos": [
+        -0.02,
+        0.46,
+        0.515
+      ],
+      "new_pos": [
+        -0.07000000074505806,
+        0.46,
+        0.515
+      ]
+    },
+    {
+      "name": "cole_hardware_mug",
+      "old_pos": [
+        -0.27033187,
+        0.21287539,
+        0.50001
+      ],
+      "new_pos": [
+        -0.32033187074505803,
+        0.21287539,
+        0.50001
+      ]
+    },
+    {
+      "name": "ramekin_deep_colors",
+      "old_pos": [
+        -0.17287016,
+        0.20220702,
+        0.50003
+      ],
+      "new_pos": [
+        -0.22287016074505805,
+        0.20220702,
+        0.50003
+      ]
+    },
+    {
+      "name": "dino_5",
+      "old_pos": [
+        -0.1792187,
+        0.40798473,
+        0.50002
+      ],
+      "new_pos": [
+        -0.22921870074505807,
+        0.40798473,
+        0.50002
+      ]
+    },
+    {
+      "name": "philips_sonicare_box",
+      "old_pos": [
+        -0.3049998,
+        0.32491112,
+        0.5
+      ],
+      "new_pos": [
+        -0.35499980074505805,
+        0.32491112,
+        0.5
+      ]
+    },
+    {
+      "name": "grandfather_doll",
+      "old_pos": [
+        -0.04442321,
+        0.38254447,
+        0.5
+      ],
+      "new_pos": [
+        -0.09442321074505805,
+        0.38254447,
+        0.5
+      ]
+    },
+    {
+      "name": "granimals_wagon",
+      "old_pos": [
+        -0.10525974,
+        0.32321281,
+        0.50002
+      ],
+      "new_pos": [
+        -0.15525974074505805,
+        0.32321281,
+        0.50002
+      ]
+    },
+    {
+      "name": "stacking_bear",
+      "old_pos": [
+        -0.26091875,
+        0.42675652,
+        0.49998
+      ],
+      "new_pos": [
+        -0.31091875074505804,
+        0.42675652,
+        0.49998
+      ]
+    },
+    {
+      "name": "talking_thomas",
+      "old_pos": [
+        -0.05036908,
+        0.20836416,
+        0.49999
+      ],
+      "new_pos": [
+        -0.10036908074505806,
+        0.20836416,
+        0.49999
+      ]
+    }
+  ],
+  "poses": [
+    {
+      "object_body_name": "cole_hardware_mug",
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\cole_hardware_mug_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "grasp_tcp_position": [
+        -0.344613254070282,
+        0.19826176762580872,
+        0.5434696078300476
+      ],
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\cole_hardware_mug_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position": [
+        -0.5796048641204834,
+        0.07519254833459854,
+        0.4998812973499298
+      ],
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\cole_hardware_mug_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_position": [
+        -0.6038862466812134,
+        0.06057891994714737,
+        0.5433409214019775
+      ]
+    },
+    {
+      "object_body_name": "granimals_wagon",
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\granimals_wagon_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "grasp_tcp_position": [
+        -0.15175758302211761,
+        0.3062821924686432,
+        0.5357745289802551
+      ],
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\granimals_wagon_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position": [
+        -0.557255744934082,
+        -0.11584986746311188,
+        0.4998878836631775
+      ],
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\granimals_wagon_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_position": [
+        -0.5537535548210144,
+        -0.13278047740459442,
+        0.5356423854827881
+      ]
+    },
+    {
+      "object_body_name": "ramekin_deep_colors",
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\ramekin_deep_colors_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "grasp_tcp_position": [
+        -0.22939763963222504,
+        0.20776499807834625,
+        0.5142293572425842
+      ],
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\ramekin_deep_colors_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position": [
+        -0.487807035446167,
+        0.1045098826289177,
+        0.49989643692970276
+      ],
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\ramekin_deep_colors_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_zrot90_scene_xneg5cm.npy",
+      "place_tcp_position": [
+        -0.49433451890945435,
+        0.11006787419319153,
+        0.5140957832336426
+      ]
+    },
+    {
+      "object_body_name": "talking_thomas",
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\talking_thomas_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "grasp_tcp_position": [
+        -0.09833848476409912,
+        0.21412666141986847,
+        0.5354496836662292
+      ],
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\talking_thomas_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position": [
+        -0.5721979737281799,
+        0.2555987536907196,
+        0.49986743927001953
+      ],
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\talking_thomas_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_position": [
+        -0.5701674222946167,
+        0.2613612413406372,
+        0.535327136516571
+      ]
+    },
+    {
+      "object_body_name": "philips_sonicare_box",
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\philips_sonicare_box_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "grasp_tcp_position": [
+        -0.36957094073295593,
+        0.3317405879497528,
+        0.5798304080963135
+      ],
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\philips_sonicare_box_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position": [
+        -0.519024670124054,
+        -0.0617455318570137,
+        0.49987444281578064
+      ],
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\philips_sonicare_box_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_position": [
+        -0.5335958003997803,
+        -0.05491606146097183,
+        0.5797048211097717
+      ]
+    },
+    {
+      "object_body_name": "stacking_bear",
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\stacking_bear_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "grasp_tcp_position": [
+        -0.3129911422729492,
+        0.4243701696395874,
+        0.5673900246620178
+      ],
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\stacking_bear_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position": [
+        -0.5561800003051758,
+        0.33772701025009155,
+        0.4998634457588196
+      ],
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\stacking_bear_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_lower_scene_xneg5cm.npy",
+      "place_tcp_position": [
+        -0.5582523941993713,
+        0.3353406488895416,
+        0.5672734379768372
+      ]
+    },
+    {
+      "object_body_name": "dino_5",
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\dino_5_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "grasp_tcp_position": [
+        -0.2505464255809784,
+        0.46555060148239136,
+        0.5250611305236816
+      ],
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\dino_5_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position": [
+        -0.47808587551116943,
+        0.24071262776851654,
+        0.4998849034309387
+      ],
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\dino_5_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_lower_rotneg45_scene_xneg5cm.npy",
+      "place_tcp_position": [
+        -0.4994135797023773,
+        0.29827848076820374,
+        0.5249260067939758
+      ]
+    },
+    {
+      "object_body_name": "grandfather_doll",
+      "grasp_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\grandfather_doll_grasp_tcp_pose_xneg15cm_yneg3cm.npy",
+      "grasp_tcp_position": [
+        -0.09530219435691833,
+        0.3856503963470459,
+        0.5376847386360168
+      ],
+      "place_body_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\grandfather_doll_place_body_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_body_position": [
+        -0.47399601340293884,
+        0.3140682280063629,
+        0.4998694360256195
+      ],
+      "place_tcp_pose_path": "E:\\zhuaqu0528\\zhuaqv\\zhuaqv\\generated_place_poses_ypos10cm_scene_xneg5cm_grasp_xneg15cm_yneg3cm\\grandfather_doll_place_tcp_pose_ypos10cm_grasp_table_xneg10cm_yneg3cm_scene_xneg5cm.npy",
+      "place_tcp_position": [
+        -0.47487500309944153,
+        0.31717416644096375,
+        0.5375542044639587
+      ]
+    }
+  ]
+}

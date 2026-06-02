@@ -1,0 +1,465 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="openarm_tabletop_ramekin_scene">
+  <compiler angle="radian" />
+  <default>
+    <joint stiffness="0" ref="0.0" />
+    <default class="robot">
+      <default class="motor_DM8009">
+        <joint frictionloss="0.1" damping="0.4" limited="true" type="hinge" />
+        <motor forcelimited="true" forcerange="-40 40" />
+      </default>
+      <default class="motor_DM4340">
+        <joint frictionloss="0.1" damping="0.4" limited="true" type="hinge" />
+        <motor forcelimited="true" forcerange="-27 27" />
+      </default>
+      <default class="motor_DM4310">
+        <joint frictionloss="0.1" damping="0.4" limited="true" type="hinge" />
+        <motor forcelimited="true" forcerange="-7 7" />
+      </default>
+      <default class="motor_finger">
+        <joint limited="true" type="slide" damping="2" stiffness="0.5" />
+        <position forcelimited="true" forcerange="-333 333" ctrllimited="true" ctrlrange="0 0.044" kp="100" />
+      </default>
+      <default class="collision">
+        <geom material="collision_material" condim="3" conaffinity="1" priority="1" group="3" solref="0.005 1" friction="1 0.01 0.01" />
+        <equality solimp="0.99 0.999 1e-05" solref="0.005 1" />
+      </default>
+      <default class="visual">
+        <geom material="visualgeom" contype="0" conaffinity="0" group="2" />
+      </default>
+    </default>
+  </default>
+  <statistic center="0.36 0 1.10" extent="1.45" meansize="0.06" />
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" />
+  <visual>
+    <headlight diffuse="0.7 0.7 0.7" ambient="0.25 0.25 0.25" specular="0.12 0.12 0.12" />
+    <rgba haze="0.92 0.95 1.0 1" />
+    <global azimuth="150" elevation="-20" offwidth="1280" offheight="720" />
+  </visual>
+  <asset>
+    <material name="default_material" rgba="0.7 0.7 0.7 1" />
+    <material name="collision_material" rgba="1.0 0.28 0.1 0.9" />
+    <mesh name="body_collision" file="assets/openarm_mujoco-master/v1/meshes/collision/body/body_link0.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link0_collision" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link0.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link0_collision_left" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link0.stl" scale="0.001 -0.001 0.001" />
+    <mesh name="link1_collision" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link1.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link1_collision_left" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link1.stl" scale="0.001 -0.001 0.001" />
+    <mesh name="link2_collision" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link2.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link2_collision_left" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link2.stl" scale="0.001 -0.001 0.001" />
+    <mesh name="link3_collision" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link3.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link3_collision_left" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link3.stl" scale="0.001 -0.001 0.001" />
+    <mesh name="link4_collision" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link4.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link5_collision" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link5.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link5_collision_left" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link5.stl" scale="0.001 -0.001 0.001" />
+    <mesh name="link6_collision" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link6.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link6_collision_left" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link6.stl" scale="0.001 -0.001 0.001" />
+    <mesh name="link7_collision" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link7.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link7_collision_left" file="assets/openarm_mujoco-master/v1/meshes/collision/arm/link7.stl" scale="0.001 -0.001 0.001" />
+    <mesh name="hand_collision" file="assets/openarm_mujoco-master/v1/meshes/collision/gripper/hand.stl" scale="0.001 0.001 0.001" />
+    <mesh name="finger_collision" file="assets/openarm_mujoco-master/v1/meshes/collision/gripper/finger.stl" scale="0.001 0.001 0.001" />
+    <mesh name="finger_collision_left" file="assets/openarm_mujoco-master/v1/meshes/collision/gripper/finger.stl" scale="0.001 -0.001 0.001" />
+    <mesh name="body_link0_0.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/body/body_link0_0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="body_link0_1.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/body/body_link0_1.obj" scale="0.001 0.001 0.001" />
+    <mesh name="body_link0_2.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/body/body_link0_2.obj" scale="0.001 0.001 0.001" />
+    <mesh name="body_link0_3.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/body/body_link0_3.obj" scale="0.001 0.001 0.001" />
+    <mesh name="body_link0_4.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/body/body_link0_4.obj" scale="0.001 0.001 0.001" />
+    <mesh name="body_link0_5.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/body/body_link0_5.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link0_0.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link0_0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link0_1.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link0_1.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link1_0.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link1_0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link1_1.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link1_1.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link1_2.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link1_2.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link1_3.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link1_3.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link2_0.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link2_0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link2_1.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link2_1.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link2_2.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link2_2.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link3_0.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link3_0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link3_1.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link3_1.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link3_2.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link3_2.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link4_0.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link4_0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link4_1.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link4_1.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link4_2.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link4_2.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link5_0.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link5_0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link5_1.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link5_1.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link5_2.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link5_2.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link6_0.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link6_0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link6_1.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link6_1.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link6_0_left.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link6_0.obj" scale="0.001 -0.001 0.001" />
+    <mesh name="link6_1_left.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link6_1.obj" scale="0.001 -0.001 0.001" />
+    <mesh name="link7_0.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link7_0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link7_1.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link7_1.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link7_0_left.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link7_0.obj" scale="0.001 -0.001 0.001" />
+    <mesh name="link7_1_left.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/arm/link7_1.obj" scale="0.001 -0.001 0.001" />
+    <mesh name="hand_0.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/gripper/hand_0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="hand_1.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/gripper/hand_1.obj" scale="0.001 0.001 0.001" />
+    <mesh name="finger_0.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/gripper/finger_0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="finger_0_flip.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/gripper/finger_0.obj" scale="0.001 -0.001 0.001" />
+    <mesh name="finger_1.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/gripper/finger_1.obj" scale="0.001 0.001 0.001" />
+    <mesh name="finger_1_flip.obj" file="assets/openarm_mujoco-master/v1/meshes/visual/gripper/finger_1.obj" scale="0.001 -0.001 0.001" />
+    <material name="matte_black" rgba="0.24705882 0.24705882 0.24705882 1.0" reflectance="0.05098039000000001" shininess="0.5" />
+    <material name="metal_silver" rgba="0.79607843 0.79607843 0.79607843 1.0" reflectance="1.0" shininess="1.0" />
+    <texture name="sky" type="skybox" builtin="gradient" rgb1="0.97 0.98 1" rgb2="0.79 0.85 0.94" width="256" height="256" />
+    <texture name="ground_grid" type="2d" builtin="checker" rgb1="0.88 0.90 0.92" rgb2="0.80 0.83 0.86" width="512" height="512" />
+    <material name="ground_mat" texture="ground_grid" texrepeat="6 6" reflectance="0.08" />
+    <material name="table_top_mat" rgba="0.78 0.66 0.51 1" specular="0.25" shininess="0.12" />
+    <material name="table_leg_mat" rgba="0.27 0.24 0.22 1" specular="0.12" shininess="0.08" />
+    <texture type="2d" name="ramekin_texture" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/texture.png" />
+    <material name="ramekin_material_0" texture="ramekin_texture" specular="0.5" shininess="0.5" />
+    <mesh name="ramekin_model" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_0" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_0.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_1" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_1.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_2" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_2.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_3" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_3.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_4" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_4.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_5" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_5.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_6" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_6.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_7" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_7.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_8" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_8.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_9" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_9.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_10" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_10.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_11" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_11.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_12" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_12.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_13" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_13.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_14" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_14.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_15" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_15.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_16" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_16.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_17" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_17.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_18" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_18.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_19" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_19.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_20" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_20.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_21" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_21.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_22" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_22.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_23" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_23.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_24" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_24.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_25" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_25.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_26" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_26.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_27" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_27.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_28" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_28.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_29" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_29.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_30" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_30.obj" scale="0.560000 0.560000 0.560000" />
+    <mesh name="ramekin_model_collision_31" file="assets/objects/BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup/model_collision_31.obj" scale="0.560000 0.560000 0.560000" />
+    <material name="platform_core_mat" rgba="0.23 0.25 0.28 1" specular="0.18" shininess="0.12" />
+    <material name="platform_cap_mat" rgba="0.72 0.74 0.77 1" specular="0.35" shininess="0.22" />
+  </asset>
+  <worldbody>
+    <body name="robot_platform" pos="0 0 0">
+      <geom name="robot_platform_core" type="box" pos="0.000000 0.000000 0.272500" size="0.240000 0.300000 0.272500" material="platform_core_mat" friction="1.0 0.02 0.002" />
+      <geom name="robot_platform_cap" type="box" pos="0.000000 0.000000 0.550000" size="0.260000 0.320000 0.005000" material="platform_cap_mat" friction="1.0 0.02 0.002" />
+    </body>
+    <body name="openarm_body_link0" pos="0.000000 0.000000 0.550000" quat="1.0 0.0 0.0 0.0">
+      <inertial pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" mass="13.89" diaginertia="1.653 1.653 0.051" />
+      <geom name="openarm_body_link0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="body_link0_3.obj" class="collision" />
+      <geom name="openarm_body_link0_visual_0" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="body_link0_0.obj" class="visual" />
+      <geom name="openarm_body_link0_visual_1" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="body_link0_1.obj" class="visual" />
+      <geom name="openarm_body_link0_visual_2" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="body_link0_2.obj" class="visual" />
+      <geom name="openarm_body_link0_visual_3" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="body_link0_3.obj" class="visual" />
+      <geom name="openarm_body_link0_visual_4" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="body_link0_4.obj" class="visual" />
+      <geom name="openarm_body_link0_visual_5" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="body_link0_5.obj" class="visual" />
+      <body name="openarm_left_link0" pos="0.0 0.031 0.698" quat="0.7071054825112363 -0.7071080798594735 0.0 0.0">
+        <inertial pos="-0.0009483362816297526 0.0001580207020448382 0.03076860287587199" quat="1.0 0.0 0.0 0.0" mass="1.1432284943239561" diaginertia="0.001128 0.000962 0.00147" />
+        <geom name="openarm_left_link0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link0_collision_left" class="collision" />
+        <geom name="openarm_left_link0_visual_0" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link0_0.obj" class="visual" />
+        <geom name="openarm_left_link0_visual_1" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link0_1.obj" class="visual" />
+        <body name="openarm_left_link1" pos="0.0 0.0 0.0625" quat="1.0 0.0 0.0 0.0">
+          <joint name="openarm_left_joint1" type="hinge" ref="0.0" class="motor_DM8009" range="-3.490659 1.3962629999999998" axis="0 0 1" />
+          <inertial pos="0.0011467657911800769 3.319987657026362e-05 0.05395284380736254" quat="1.0 0.0 0.0 0.0" mass="1.1416684646202298" diaginertia="0.001567 0.001273 0.001016" />
+          <geom name="openarm_left_link1_collision" pos="-0.0 0.0 -0.0625" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link1_collision_left" class="collision" />
+          <geom name="openarm_left_link1_visual_0" pos="-0.0 0.0 -0.0625" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link1_0.obj" class="visual" />
+          <geom name="openarm_left_link1_visual_2" pos="-0.0 0.0 -0.0625" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link1_2.obj" class="visual" />
+          <geom name="openarm_left_link1_visual_3" pos="-0.0 0.0 -0.0625" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link1_3.obj" class="visual" />
+          <body name="openarm_left_link2" pos="-0.0301 0.0 0.06" quat="0.7071067811882787 -0.7071067811848163 0.0 0.0">
+            <joint name="openarm_left_joint2" type="hinge" ref="0.0" class="motor_DM8009" range="-3.3161253267948965 0.17453267320510335" axis="-1 0 0" />
+            <inertial pos="0.00839629182351943 -2.0145102027597523e-08 0.03256649300522363" quat="1.0 0.0 0.0 0.0" mass="0.2775092746011571" diaginertia="0.000359 0.000376 0.000232" />
+            <geom name="openarm_left_link2_collision" pos="0.0301 0.0 -0.1225" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link2_collision_left" class="collision" />
+            <geom name="openarm_left_link2_visual_0" pos="0.0301 0.0 -0.1225" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link2_0.obj" class="visual" />
+            <geom name="openarm_left_link2_visual_1" pos="0.0301 0.0 -0.1225" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link2_1.obj" class="visual" />
+            <geom name="openarm_left_link2_visual_2" pos="0.0301 0.0 -0.1225" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link2_2.obj" class="visual" />
+            <body name="openarm_left_link3" pos="0.0301 0.0 0.06625" quat="1.0 0.0 0.0 0.0">
+              <joint name="openarm_left_joint3" type="hinge" ref="0.0" class="motor_DM4340" range="-1.570796 1.570796" axis="0 0 1" />
+              <inertial pos="-0.002104752099628911 0.0005549085042607548 0.08847470545721961" quat="1.0 0.0 0.0 0.0" mass="1.073863338202347" diaginertia="0.004372 0.004319 0.000661" />
+              <geom name="openarm_left_link3_collision" pos="-0.0 -0.0 -0.18875" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link3_collision_left" class="collision" />
+              <geom name="openarm_left_link3_visual_0" pos="-0.0 -0.0 -0.18875" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link3_0.obj" class="visual" />
+              <geom name="openarm_left_link3_visual_1" pos="-0.0 -0.0 -0.18875" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link3_1.obj" class="visual" />
+              <geom name="openarm_left_link3_visual_2" pos="-0.0 -0.0 -0.18875" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link3_2.obj" class="visual" />
+              <body name="openarm_left_link4" pos="-0.0 0.0315 0.15375" quat="1.0 0.0 0.0 0.0">
+                <joint name="openarm_left_joint4" type="hinge" ref="0.0" class="motor_DM4340" range="0.0 2.443461" axis="0 1 0" />
+                <inertial pos="-0.0029006831074562967 -0.03030575826634669 0.06339637422196209" quat="1.0 0.0 0.0 0.0" mass="0.6348534566833373" diaginertia="0.001577 0.001346 0.001104" />
+                <geom name="openarm_left_link4_collision" pos="0.0 -0.0315 -0.3425" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link4_collision" class="collision" />
+                <geom name="openarm_left_link4_visual_0" pos="0.0 -0.0315 -0.3425" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link4_0.obj" class="visual" />
+                <geom name="openarm_left_link4_visual_1" pos="0.0 -0.0315 -0.3425" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link4_1.obj" class="visual" />
+                <geom name="openarm_left_link4_visual_2" pos="0.0 -0.0315 -0.3425" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link4_2.obj" class="visual" />
+                <body name="openarm_left_link5" pos="0.0 -0.0315 0.0955" quat="1.0 0.0 0.0 0.0">
+                  <joint name="openarm_left_joint5" type="hinge" ref="0.0" class="motor_DM4310" range="-1.570796 1.570796" axis="0 0 1" />
+                  <inertial pos="-0.003049665024221911 0.0008866902457326625 0.043079803024980934" quat="1.0 0.0 0.0 0.0" mass="0.6156588026168502" diaginertia="0.000423 0.000445 0.000324" />
+                  <geom name="openarm_left_link5_collision" pos="-0.0 -0.0 -0.438" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link5_collision_left" class="collision" />
+                  <geom name="openarm_left_link5_visual_0" pos="-0.0 -0.0 -0.438" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link5_0.obj" class="visual" />
+                  <geom name="openarm_left_link5_visual_1" pos="-0.0 -0.0 -0.438" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link5_1.obj" class="visual" />
+                  <geom name="openarm_left_link5_visual_2" pos="-0.0 -0.0 -0.438" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link5_2.obj" class="visual" />
+                  <body name="openarm_left_link6" pos="0.0375 0.0 0.1205" quat="1.0 0.0 0.0 0.0">
+                    <joint name="openarm_left_joint6" type="hinge" ref="0.0" class="motor_DM4310" range="-0.785398 0.785398" axis="1 0 0" />
+                    <inertial pos="-0.037136587005447405 0.00033230528343419053 -9.498374522309838e-05" quat="1.0 0.0 0.0 0.0" mass="0.475202773187987" diaginertia="0.000143 0.000157 0.000159" />
+                    <geom name="openarm_left_link6_collision" pos="-0.0375 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link6_collision_left" class="collision" />
+                    <geom name="openarm_left_link6_visual_0" pos="-0.0375 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link6_0_left.obj" class="visual" />
+                    <geom name="openarm_left_link6_visual_1" pos="-0.0375 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link6_1_left.obj" class="visual" />
+                    <body name="openarm_left_link7" pos="-0.0375 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+                      <joint name="openarm_left_joint7" type="hinge" ref="0.0" class="motor_DM4310" range="-1.570796 1.570796" axis="0 -1 0" />
+                      <inertial pos="6.875510271106056e-05 -0.01766175250761268 0.06651945409987448" quat="1.0 0.0 0.0 0.0" mass="0.4659771327380578" diaginertia="0.000639 0.000497 0.000342" />
+                      <geom name="openarm_left_link7_collision" pos="0.0 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link7_collision_left" class="collision" />
+                      <geom name="openarm_left_link7_visual_0" pos="0.0 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link7_0_left.obj" class="visual" />
+                      <geom name="openarm_left_link7_visual_1" pos="0.0 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link7_1_left.obj" class="visual" />
+                      <body name="openarm_left_link8" pos="1e-06 0.0205 0.0" quat="1.0 0.0 0.0 0.0">
+                        <body name="openarm_left_hand" pos="0 -0.025 0.1001" quat="1.0 0.0 0.0 0.0">
+                          <inertial pos="0.0 0.002 0.01" quat="1.0 0.0 0.0 0.0" mass="0.15" diaginertia="0.0001 0.00025 0.00017" />
+                          <geom name="openarm_left_hand_collision" pos="0.0 0.005 -0.6585" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="hand_collision" class="collision" />
+                          <geom name="openarm_left_hand_visual_0" pos="0.0 0.005 -0.6585" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="hand_0.obj" class="visual" />
+                          <geom name="openarm_left_hand_visual_1" pos="0.0 0.005 -0.6585" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="hand_1.obj" class="visual" />
+                          <body name="openarm_left_hand_tcp" pos="0 -0.0 0.08" quat="1.0 0.0 0.0 0.0" />
+                          <body name="openarm_left_right_finger" pos="0 0.00 0.015" quat="1.0 0.0 0.0 0.0">
+                            <joint name="openarm_left_finger_joint1" type="slide" ref="0.0" class="motor_finger" range="0.0 0.044" axis="0 -1 0" />
+                            <inertial pos="0.0064528 -0.01702 0.0219685" quat="1.0 0.0 0.0 0.0" mass="0.03602545343277134" diaginertia="2.3749999999999997e-06 2.3749999999999997e-06 7.5e-07" />
+                            <geom name="openarm_left_right_finger_collision" pos="0.0 0.05 -0.673001" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="finger_collision_left" class="collision" />
+                            <geom name="openarm_left_right_finger_visual_0" pos="0.0 0.05 -0.673001" quat="1.0 0.0 0.0 0.0" material="default_material" type="mesh" mesh="finger_0_flip.obj" class="visual" />
+                            <geom name="openarm_left_right_finger_visual_1" pos="0.0 0.05 -0.673001" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="finger_1_flip.obj" class="visual" />
+                          </body>
+                          <body name="openarm_left_left_finger" pos="0 0.012 0.015" quat="1.0 0.0 0.0 0.0">
+                            <joint name="openarm_left_finger_joint2" type="slide" ref="0.0" class="motor_finger" range="0.0 0.044" axis="0 1 0" />
+                            <inertial pos="0.0064528 0.01702 0.0219685" quat="1.0 0.0 0.0 0.0" mass="0.03602545343277134" diaginertia="2.3749999999999997e-06 2.3749999999999997e-06 7.5e-07" />
+                            <geom name="openarm_left_left_finger_collision" pos="0.0 -0.05 -0.673001" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="finger_collision" class="collision" />
+                            <geom name="openarm_left_left_finger_visual_0" pos="0.0 -0.05 -0.673001" quat="1.0 0.0 0.0 0.0" material="default_material" type="mesh" mesh="finger_0.obj" class="visual" />
+                            <geom name="openarm_left_left_finger_visual_1" pos="0.0 -0.05 -0.673001" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="finger_1.obj" class="visual" />
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="openarm_right_link0" pos="0.0 -0.031 0.698" quat="0.7071054825112363 0.7071080798594735 0.0 0.0">
+        <inertial pos="-0.0009483362816297526 0.0001580207020448382 0.03076860287587199" quat="1.0 0.0 0.0 0.0" mass="1.1432284943239561" diaginertia="0.001128 0.000962 0.00147" />
+        <geom name="openarm_right_link0_collision" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link0_collision" class="collision" />
+        <geom name="openarm_right_link0_visual_0" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link0_0.obj" class="visual" />
+        <geom name="openarm_right_link0_visual_1" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link0_1.obj" class="visual" />
+        <body name="openarm_right_link1" pos="0.0 0.0 0.0625" quat="1.0 0.0 0.0 0.0">
+          <joint name="openarm_right_joint1" type="hinge" ref="0.0" class="motor_DM8009" range="-1.396263 3.490659" axis="0 0 1" />
+          <inertial pos="0.0011467657911800769 3.319987657026362e-05 0.05395284380736254" quat="1.0 0.0 0.0 0.0" mass="1.1416684646202298" diaginertia="0.001567 0.001273 0.001016" />
+          <geom name="openarm_right_link1_collision" pos="-0.0 0.0 -0.0625" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link1_collision" class="collision" />
+          <geom name="openarm_right_link1_visual_0" pos="-0.0 0.0 -0.0625" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link1_0.obj" class="visual" />
+          <geom name="openarm_right_link1_visual_2" pos="-0.0 0.0 -0.0625" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link1_2.obj" class="visual" />
+          <geom name="openarm_right_link1_visual_3" pos="-0.0 0.0 -0.0625" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link1_3.obj" class="visual" />
+          <body name="openarm_right_link2" pos="-0.0301 0.0 0.06" quat="0.7071067811882787 0.7071067811848163 0.0 0.0">
+            <joint name="openarm_right_joint2" type="hinge" ref="0.0" class="motor_DM8009" range="-0.17453267320510335 3.3161253267948965" axis="-1 0 0" />
+            <inertial pos="0.00839629182351943 -2.0145102027597523e-08 0.03256649300522363" quat="1.0 0.0 0.0 0.0" mass="0.2775092746011571" diaginertia="0.000359 0.000376 0.000232" />
+            <geom name="openarm_right_link2_collision" pos="0.0301 0.0 -0.1225" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link2_collision" class="collision" />
+            <geom name="openarm_right_link2_visual_0" pos="0.0301 0.0 -0.1225" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link2_0.obj" class="visual" />
+            <geom name="openarm_right_link2_visual_1" pos="0.0301 0.0 -0.1225" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link2_1.obj" class="visual" />
+            <geom name="openarm_right_link2_visual_2" pos="0.0301 0.0 -0.1225" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link2_2.obj" class="visual" />
+            <body name="openarm_right_link3" pos="0.0301 0.0 0.06625" quat="1.0 0.0 0.0 0.0">
+              <joint name="openarm_right_joint3" type="hinge" ref="0.0" class="motor_DM4340" range="-1.570796 1.570796" axis="0 0 1" />
+              <inertial pos="-0.002104752099628911 0.0005549085042607548 0.08847470545721961" quat="1.0 0.0 0.0 0.0" mass="1.073863338202347" diaginertia="0.004372 0.004319 0.000661" />
+              <geom name="openarm_right_link3_collision" pos="-0.0 -0.0 -0.18875" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link3_collision" class="collision" />
+              <geom name="openarm_right_link3_visual_0" pos="-0.0 -0.0 -0.18875" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link3_0.obj" class="visual" />
+              <geom name="openarm_right_link3_visual_1" pos="-0.0 -0.0 -0.18875" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link3_1.obj" class="visual" />
+              <geom name="openarm_right_link3_visual_2" pos="-0.0 -0.0 -0.18875" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link3_2.obj" class="visual" />
+              <body name="openarm_right_link4" pos="-0.0 0.0315 0.15375" quat="1.0 0.0 0.0 0.0">
+                <joint name="openarm_right_joint4" type="hinge" ref="0.0" class="motor_DM4340" range="0.0 2.443461" axis="0 1 0" />
+                <inertial pos="-0.0029006831074562967 -0.03030575826634669 0.06339637422196209" quat="1.0 0.0 0.0 0.0" mass="0.6348534566833373" diaginertia="0.001577 0.001346 0.001104" />
+                <geom name="openarm_right_link4_collision" pos="0.0 -0.0315 -0.3425" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link4_collision" class="collision" />
+                <geom name="openarm_right_link4_visual_0" pos="0.0 -0.0315 -0.3425" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link4_0.obj" class="visual" />
+                <geom name="openarm_right_link4_visual_1" pos="0.0 -0.0315 -0.3425" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link4_1.obj" class="visual" />
+                <geom name="openarm_right_link4_visual_2" pos="0.0 -0.0315 -0.3425" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link4_2.obj" class="visual" />
+                <body name="openarm_right_link5" pos="0.0 -0.0315 0.0955" quat="1.0 0.0 0.0 0.0">
+                  <joint name="openarm_right_joint5" type="hinge" ref="0.0" class="motor_DM4310" range="-1.570796 1.570796" axis="0 0 1" />
+                  <inertial pos="-0.003049665024221911 0.0008866902457326625 0.043079803024980934" quat="1.0 0.0 0.0 0.0" mass="0.6156588026168502" diaginertia="0.000423 0.000445 0.000324" />
+                  <geom name="openarm_right_link5_collision" pos="-0.0 -0.0 -0.438" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link5_collision" class="collision" />
+                  <geom name="openarm_right_link5_visual_0" pos="-0.0 -0.0 -0.438" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link5_0.obj" class="visual" />
+                  <geom name="openarm_right_link5_visual_1" pos="-0.0 -0.0 -0.438" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link5_1.obj" class="visual" />
+                  <geom name="openarm_right_link5_visual_2" pos="-0.0 -0.0 -0.438" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link5_2.obj" class="visual" />
+                  <body name="openarm_right_link6" pos="0.0375 0.0 0.1205" quat="1.0 0.0 0.0 0.0">
+                    <joint name="openarm_right_joint6" type="hinge" ref="0.0" class="motor_DM4310" range="-0.785398 0.785398" axis="1 0 0" />
+                    <inertial pos="-0.037136587005447405 0.00033230528343419053 -9.498374522309838e-05" quat="1.0 0.0 0.0 0.0" mass="0.475202773187987" diaginertia="0.000143 0.000157 0.000159" />
+                    <geom name="openarm_right_link6_collision" pos="-0.0375 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link6_collision" class="collision" />
+                    <geom name="openarm_right_link6_visual_0" pos="-0.0375 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link6_0.obj" class="visual" />
+                    <geom name="openarm_right_link6_visual_1" pos="-0.0375 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link6_1.obj" class="visual" />
+                    <body name="openarm_right_link7" pos="-0.0375 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+                      <joint name="openarm_right_joint7" type="hinge" ref="0.0" class="motor_DM4310" range="-1.570796 1.570796" axis="0 1 0" />
+                      <inertial pos="6.875510271106056e-05 -0.01766175250761268 0.06651945409987448" quat="1.0 0.0 0.0 0.0" mass="0.4659771327380578" diaginertia="0.000639 0.000497 0.000342" />
+                      <geom name="openarm_right_link7_collision" pos="0.0 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="link7_collision" class="collision" />
+                      <geom name="openarm_right_link7_visual_0" pos="0.0 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="link7_0.obj" class="visual" />
+                      <geom name="openarm_right_link7_visual_1" pos="0.0 -0.0 -0.5585" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="link7_1.obj" class="visual" />
+                      <body name="openarm_right_link8" pos="1e-06 0.0205 0.0" quat="1.0 0.0 0.0 0.0">
+                        <body name="openarm_right_hand" pos="0 -0.025 0.1001" quat="1.0 0.0 0.0 0.0">
+                          <inertial pos="0.0 0.002 0.01" quat="1.0 0.0 0.0 0.0" mass="0.15" diaginertia="0.0001 0.00025 0.00017" />
+                          <geom name="openarm_right_hand_collision" pos="0.0 0.005 -0.6585" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="hand_collision" class="collision" />
+                          <geom name="openarm_right_hand_visual_0" pos="0.0 0.005 -0.6585" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="hand_0.obj" class="visual" />
+                          <geom name="openarm_right_hand_visual_1" pos="0.0 0.005 -0.6585" quat="1.0 0.0 0.0 0.0" material="metal_silver" type="mesh" mesh="hand_1.obj" class="visual" />
+                          <body name="openarm_right_hand_tcp" pos="0 -0.0 0.08" quat="1.0 0.0 0.0 0.0" />
+                          <body name="openarm_right_right_finger" pos="0 0.00 0.015" quat="1.0 0.0 0.0 0.0">
+                            <joint name="openarm_right_finger_joint1" type="slide" ref="0.0" class="motor_finger" range="0.0 0.044" axis="0 -1 0" />
+                            <inertial pos="0.0064528 -0.01702 0.0219685" quat="1.0 0.0 0.0 0.0" mass="0.03602545343277134" diaginertia="2.3749999999999997e-06 2.3749999999999997e-06 7.5e-07" />
+                            <geom name="openarm_right_right_finger_collision" pos="0.0 0.05 -0.673001" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="finger_collision_left" class="collision" />
+                            <geom name="openarm_right_right_finger_visual_0" pos="0.0 0.05 -0.673001" quat="1.0 0.0 0.0 0.0" material="default_material" type="mesh" mesh="finger_0_flip.obj" class="visual" />
+                            <geom name="openarm_right_right_finger_visual_1" pos="0.0 0.05 -0.673001" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="finger_1_flip.obj" class="visual" />
+                          </body>
+                          <body name="openarm_right_left_finger" pos="0 0.012 0.015" quat="1.0 0.0 0.0 0.0">
+                            <joint name="openarm_right_finger_joint2" type="slide" ref="0.0" class="motor_finger" range="0.0 0.044" axis="0 1 0" />
+                            <inertial pos="0.0064528 0.01702 0.0219685" quat="1.0 0.0 0.0 0.0" mass="0.03602545343277134" diaginertia="2.3749999999999997e-06 2.3749999999999997e-06 7.5e-07" />
+                            <geom name="openarm_right_left_finger_collision" pos="0.0 -0.05 -0.673001" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="finger_collision" class="collision" />
+                            <geom name="openarm_right_left_finger_visual_0" pos="0.0 -0.05 -0.673001" quat="1.0 0.0 0.0 0.0" material="default_material" type="mesh" mesh="finger_0.obj" class="visual" />
+                            <geom name="openarm_right_left_finger_visual_1" pos="0.0 -0.05 -0.673001" quat="1.0 0.0 0.0 0.0" material="matte_black" type="mesh" mesh="finger_1.obj" class="visual" />
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <camera name="robot_body_overhead" pos="0.220000 0.000000 0.600000" xyaxes="0.145494 -0.989359 0.000000 0.715638 0.105241 0.690497" fovy="62" />
+      <camera name="m2t2_rgbd_pick" pos="0.020000 0.000000 0.580000" xyaxes="0.000000 -1.000000 0.000000 0.582688 0.000000 0.812696" fovy="88" />
+    </body>
+    <site name="world_site" pos="0 0 0" quat="1 0 0 0" />
+    <camera name="front_camera" mode="track" fovy="90.0" quat="4.329780281177467e-17 4.329780281177466e-17 0.7071067811865475 0.7071067811865476" pos="0.0 2.0 0.5" />
+    <camera name="side_camera" mode="track" fovy="90.0" quat="-0.5 -0.4999999999999999 0.5 0.5000000000000001" pos="-2.0 0.0 0.5" />
+    <light name="workspace_key_light" pos="1.8 -1.6 3.0" dir="-0.45 0.35 -1" diffuse="1 1 1" specular="0.2 0.2 0.2" />
+    <light name="workspace_fill_light" pos="-1.1 1.0 2.4" dir="0.2 -0.3 -1" diffuse="0.45 0.45 0.45" />
+    <camera name="overview" pos="1.60 -1.52 2.02" xyaxes="0.69 0.72 0 -0.41 0.39 0.82" />
+    <camera name="robot_side" pos="0.10 -1.12 1.58" xyaxes="1 0 0 0 0.50 0.86" />
+    <camera name="grasp_side" pos="1.24 0 1.48" xyaxes="0 1 0 -0.36 0 0.93" />
+    <geom name="ground" type="plane" pos="0 0 0" size="0 0 1" material="ground_mat" friction="1.1 0.02 0.002" />
+    <body name="table" pos="0.550000 0.000000 0.000000">
+      <geom name="table_top" type="box" pos="0 0 0.735" size="0.4000 0.6000 0.0250" material="table_top_mat" friction="1.0 0.03 0.003" />
+      <geom name="table_leg_front_right" type="box" pos="0.330000 0.530000 0.367500" size="0.0350 0.0350 0.3675" material="table_leg_mat" friction="0.9 0.03 0.002" />
+      <geom name="table_leg_rear_right" type="box" pos="0.330000 -0.530000 0.367500" size="0.0350 0.0350 0.3675" material="table_leg_mat" friction="0.9 0.03 0.002" />
+      <geom name="table_leg_front_left" type="box" pos="-0.330000 0.530000 0.367500" size="0.0350 0.0350 0.3675" material="table_leg_mat" friction="0.9 0.03 0.002" />
+      <geom name="table_leg_rear_left" type="box" pos="-0.330000 -0.530000 0.367500" size="0.0350 0.0350 0.3675" material="table_leg_mat" friction="0.9 0.03 0.002" />
+    </body>
+    <body name="ramekin" pos="0.354706 0.029894 0.759538" quat="-0.795184 -0.003437 -0.004648 0.606341">
+      <freejoint name="ramekin_freejoint" />
+      <site name="ramekin_grasp_hint" type="sphere" size="0.0064" pos="0.000006 0.000013 0.014479" group="4" rgba="0.91 0.18 0.18 0.6" />
+      <body name="ramekin_model">
+        <geom material="ramekin_material_0" mesh="ramekin_model" type="mesh" contype="0" conaffinity="0" group="2" />
+        <geom mesh="ramekin_model_collision_0" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_1" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_2" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_3" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_4" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_5" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_6" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_7" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_8" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_9" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_10" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_11" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_12" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_13" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_14" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_15" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_16" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_17" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_18" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_19" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_20" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_21" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_22" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_23" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_24" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_25" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_26" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_27" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_28" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_29" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_30" type="mesh" group="3" />
+        <geom mesh="ramekin_model_collision_31" type="mesh" group="3" />
+      </body>
+    </body>
+    <body name="obj0_center_pose" pos="0.346022983 0.0176352406 0.777895815" quat="-0.00936564063 0.979907079 -0.199189817 -0.00422117349">
+      <geom name="obj0_center_pose_origin" type="sphere" size="0.008" rgba="1 0.85 0.2 0.95" contype="0" conaffinity="0" group="0" />
+      <geom name="obj0_center_pose_x_axis" type="capsule" fromto="0 0 0 0.08 0 0" size="0.004" rgba="1 0 0 0.95" contype="0" conaffinity="0" group="0" />
+      <geom name="obj0_center_pose_y_axis" type="capsule" fromto="0 0 0 0 0.08 0" size="0.004" rgba="0 1 0 0.95" contype="0" conaffinity="0" group="0" />
+      <geom name="obj0_center_pose_z_axis" type="capsule" fromto="0 0 0 0 0 0.08" size="0.004" rgba="0.15 0.45 1 0.95" contype="0" conaffinity="0" group="0" />
+    </body>
+    <body name="obj1_center_pose" pos="0.346692572 0.0209920448 0.77960525" quat="-0.00507475747 0.989198669 -0.146095624 -0.0107846948">
+      <geom name="obj1_center_pose_origin" type="sphere" size="0.008" rgba="1 0.85 0.2 0.95" contype="0" conaffinity="0" group="0" />
+      <geom name="obj1_center_pose_x_axis" type="capsule" fromto="0 0 0 0.08 0 0" size="0.004" rgba="1 0 0 0.95" contype="0" conaffinity="0" group="0" />
+      <geom name="obj1_center_pose_y_axis" type="capsule" fromto="0 0 0 0 0.08 0" size="0.004" rgba="0 1 0 0.95" contype="0" conaffinity="0" group="0" />
+      <geom name="obj1_center_pose_z_axis" type="capsule" fromto="0 0 0 0 0 0.08" size="0.004" rgba="0.15 0.45 1 0.95" contype="0" conaffinity="0" group="0" />
+    </body>
+    <body name="obj2_center_pose" pos="0.375930322 0.0197788348 0.778756697" quat="-0.0289639799 0.581713331 0.807065354 -0.0970371196">
+      <geom name="obj2_center_pose_origin" type="sphere" size="0.008" rgba="1 0.85 0.2 0.95" contype="0" conaffinity="0" group="0" />
+      <geom name="obj2_center_pose_x_axis" type="capsule" fromto="0 0 0 0.08 0 0" size="0.004" rgba="1 0 0 0.95" contype="0" conaffinity="0" group="0" />
+      <geom name="obj2_center_pose_y_axis" type="capsule" fromto="0 0 0 0 0.08 0" size="0.004" rgba="0 1 0 0.95" contype="0" conaffinity="0" group="0" />
+      <geom name="obj2_center_pose_z_axis" type="capsule" fromto="0 0 0 0 0 0.08" size="0.004" rgba="0.15 0.45 1 0.95" contype="0" conaffinity="0" group="0" />
+    </body>
+  </worldbody>
+  <tendon>
+    <fixed name="split_right">
+      <joint joint="openarm_right_finger_joint1" coef="0.5" />
+      <joint joint="openarm_right_finger_joint2" coef="0.5" />
+    </fixed>
+    <fixed name="split_left">
+      <joint joint="openarm_left_finger_joint1" coef="0.5" />
+      <joint joint="openarm_left_finger_joint2" coef="0.5" />
+    </fixed>
+  </tendon>
+  <equality>
+    <joint joint1="openarm_right_finger_joint1" joint2="openarm_right_finger_joint2" solimp="0.95 0.99 0.001" solref="0.005 1" />
+    <joint joint1="openarm_left_finger_joint1" joint2="openarm_left_finger_joint2" solimp="0.95 0.99 0.001" solref="0.005 1" />
+  </equality>
+  <actuator>
+    <motor name="left_joint1_ctrl" joint="openarm_left_joint1" class="motor_DM8009" />
+    <motor name="left_joint2_ctrl" joint="openarm_left_joint2" class="motor_DM8009" />
+    <motor name="left_joint3_ctrl" joint="openarm_left_joint3" class="motor_DM4340" />
+    <motor name="left_joint4_ctrl" joint="openarm_left_joint4" class="motor_DM4340" />
+    <motor name="left_joint5_ctrl" joint="openarm_left_joint5" class="motor_DM4310" />
+    <motor name="left_joint6_ctrl" joint="openarm_left_joint6" class="motor_DM4310" />
+    <motor name="left_joint7_ctrl" joint="openarm_left_joint7" class="motor_DM4310" />
+    <motor name="left_finger1_ctrl" joint="openarm_left_finger_joint1" class="motor_finger" />
+    <motor name="left_finger2_ctrl" joint="openarm_left_finger_joint2" class="motor_finger" />
+    <motor name="right_joint1_ctrl" joint="openarm_right_joint1" class="motor_DM8009" />
+    <motor name="right_joint2_ctrl" joint="openarm_right_joint2" class="motor_DM8009" />
+    <motor name="right_joint3_ctrl" joint="openarm_right_joint3" class="motor_DM4340" />
+    <motor name="right_joint4_ctrl" joint="openarm_right_joint4" class="motor_DM4340" />
+    <motor name="right_joint5_ctrl" joint="openarm_right_joint5" class="motor_DM4310" />
+    <motor name="right_joint6_ctrl" joint="openarm_right_joint6" class="motor_DM4310" />
+    <motor name="right_joint7_ctrl" joint="openarm_right_joint7" class="motor_DM4310" />
+    <position name="right_finger1_ctrl" joint="openarm_right_finger_joint1" class="motor_finger" />
+    <position name="right_finger2_ctrl" joint="openarm_right_finger_joint2" class="motor_finger" />
+  </actuator>
+  <contact>
+    <exclude body1="openarm_body_link0" body2="openarm_left_link0" />
+    <exclude body1="openarm_left_link0" body2="openarm_left_link1" />
+    <exclude body1="openarm_left_link0" body2="openarm_left_link2" />
+    <exclude body1="openarm_left_link0" body2="openarm_left_link3" />
+    <exclude body1="openarm_left_link1" body2="openarm_left_link2" />
+    <exclude body1="openarm_left_link1" body2="openarm_left_link3" />
+    <exclude body1="openarm_left_link2" body2="openarm_left_link3" />
+    <exclude body1="openarm_left_link3" body2="openarm_left_link4" />
+    <exclude body1="openarm_left_link4" body2="openarm_left_link5" />
+    <exclude body1="openarm_left_link5" body2="openarm_left_link6" />
+    <exclude body1="openarm_left_link5" body2="openarm_left_link7" />
+    <exclude body1="openarm_left_link6" body2="openarm_left_link7" />
+    <exclude body1="openarm_body_link0" body2="openarm_right_link0" />
+    <exclude body1="openarm_right_link0" body2="openarm_right_link1" />
+    <exclude body1="openarm_right_link0" body2="openarm_right_link2" />
+    <exclude body1="openarm_right_link0" body2="openarm_right_link3" />
+    <exclude body1="openarm_right_link1" body2="openarm_right_link2" />
+    <exclude body1="openarm_right_link1" body2="openarm_right_link3" />
+    <exclude body1="openarm_right_link2" body2="openarm_right_link3" />
+    <exclude body1="openarm_right_link3" body2="openarm_right_link4" />
+    <exclude body1="openarm_right_link4" body2="openarm_right_link5" />
+    <exclude body1="openarm_right_link5" body2="openarm_right_link6" />
+    <exclude body1="openarm_right_link5" body2="openarm_right_link7" />
+    <exclude body1="openarm_right_link6" body2="openarm_right_link7" />
+    <exclude body1="openarm_left_hand" body2="openarm_left_right_finger" />
+    <exclude body1="openarm_left_hand" body2="openarm_left_left_finger" />
+    <exclude body1="openarm_right_hand" body2="openarm_right_right_finger" />
+    <exclude body1="openarm_right_hand" body2="openarm_right_left_finger" />
+  </contact>
+</mujoco>
